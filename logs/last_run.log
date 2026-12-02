@@ -1,25 +1,25 @@
-2026-12-01 11:57:10,826 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-01 11:57:11,376 [INFO] NWS CA: 35 active alerts
-2026-12-01 11:57:11,480 [INFO] NWS NV: 5 active alerts
-2026-12-01 11:57:11,481 [INFO]   not Sierra: Flash Flood Warning — Ventura, CA
-2026-12-01 11:57:11,481 [INFO]   not Sierra: High Wind Warning — Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; Souther
-2026-12-01 11:57:11,481 [INFO]   not Sierra: Winter Storm Warning — Sheep Range; Spring Mountains-Red Rock Canyon
-2026-12-01 11:57:11,481 [INFO] NWS: 0 Sierra warning products in 0 hazards
-2026-12-01 11:57:12,210 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-01 11:57:12,403 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-01 11:57:12,761 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-01 11:57:14,287 [INFO] Gauge MDSC1: no flooding 36.7
-2026-12-01 11:57:14,495 [INFO] Gauge OBBC1: no flooding 1.99
-2026-12-01 11:57:14,649 [INFO] Gauge HPIC1: no flooding 1.93
-2026-12-01 11:57:14,908 [INFO] Gauge POHC1: no flooding 2.52
-2026-12-01 11:57:15,108 [INFO] Gauge TRTC1: no flooding 2.56
-2026-12-01 11:57:15,319 [INFO] Gauge UTHC1: no flooding 5.54
-2026-12-01 11:57:15,608 [INFO] Gauge FARC1: no flooding 3.83
-2026-12-01 11:57:15,713 [INFO] Gauge TRRN2: no flooding 4.5
-2026-12-01 11:57:15,814 [INFO] Gauge WOOC1: no flooding 9.93
-2026-12-01 11:57:16,063 [INFO] Gauge CEMC1: no flooding 2.65
-2026-12-01 11:57:16,299 [INFO] Gauge GRDN2: no flooding 9.81
-2026-12-01 11:57:16,491 [INFO] Gauge CLEC1: no flooding 2.43
-2026-12-01 11:57:16,605 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-01 11:57:16,817 [INFO] USGS: 1 quakes M3.5+ in 24 h
-2026-12-01 11:57:16,818 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=30
+2026-12-02 10:41:10,875 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-02 10:41:11,385 [INFO] NWS CA: 20 active alerts
+2026-12-02 10:41:11,568 [INFO] NWS NV: 8 active alerts
+2026-12-02 10:41:11,569 [INFO]   not Sierra: Flood Warning — Inyo, CA
+2026-12-02 10:41:11,569 [INFO]   not Sierra: Flood Warning — San Diego, CA
+2026-12-02 10:41:11,569 [INFO]   not Sierra: Winter Storm Warning — Sheep Range; Spring Mountains-Red Rock Canyon
+2026-12-02 10:41:11,569 [INFO] NWS: 0 Sierra warning products in 0 hazards
+2026-12-02 10:41:11,850 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-02 10:41:12,145 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-02 10:41:12,391 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-02 10:41:14,323 [INFO] Gauge MDSC1: no flooding 36.97
+2026-12-02 10:41:14,650 [INFO] Gauge OBBC1: no flooding 2.05
+2026-12-02 10:41:14,954 [INFO] Gauge HPIC1: no flooding 1.87
+2026-12-02 10:41:15,179 [INFO] Gauge POHC1: no flooding 2.31
+2026-12-02 10:41:15,478 [INFO] Gauge TRTC1: no flooding 2.56
+2026-12-02 10:41:15,697 [INFO] Gauge UTHC1: no flooding 5.51
+2026-12-02 10:41:15,929 [INFO] Gauge FARC1: no flooding 3.57
+2026-12-02 10:41:16,154 [INFO] Gauge TRRN2: no flooding 4.24
+2026-12-02 10:41:16,483 [INFO] Gauge WOOC1: no flooding 9.83
+2026-12-02 10:41:16,679 [INFO] Gauge CEMC1: no flooding 2.57
+2026-12-02 10:41:16,809 [INFO] Gauge GRDN2: no flooding 9.75
+2026-12-02 10:41:16,977 [INFO] Gauge CLEC1: no flooding 2.35
+2026-12-02 10:41:17,086 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-02 10:41:17,324 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-02 10:41:17,326 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=30
