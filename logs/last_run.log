@@ -1,25 +1,26 @@
-2026-12-03 12:56:42,367 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-03 12:56:42,843 [INFO] NWS CA: 8 active alerts
-2026-12-03 12:56:42,886 [INFO] NWS NV: 3 active alerts
-2026-12-03 12:56:42,887 [INFO]   not Sierra: Flood Warning — Inyo, CA; San Bernardino, CA
-2026-12-03 12:56:42,887 [INFO]   not Sierra: Winter Storm Warning — Ruby Mountains and East Humboldt Range
-2026-12-03 12:56:42,887 [INFO]   not Sierra: Winter Storm Warning — Northern Elko County; White Pine County; Southern Lander County and Southern Eureka County
-2026-12-03 12:56:42,887 [INFO] NWS: 0 Sierra warning products in 0 hazards
-2026-12-03 12:56:43,298 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-03 12:56:43,696 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-03 12:56:44,016 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-03 12:56:47,077 [INFO] Gauge MDSC1: no flooding 36.85
-2026-12-03 12:56:47,487 [INFO] Gauge OBBC1: no flooding 1.99
-2026-12-03 12:56:47,820 [INFO] Gauge HPIC1: no flooding 1.77
-2026-12-03 12:56:48,094 [INFO] Gauge POHC1: no flooding 2.15
-2026-12-03 12:56:48,490 [INFO] Gauge TRTC1: no flooding 2.56
-2026-12-03 12:56:48,838 [INFO] Gauge UTHC1: no flooding 5.5
-2026-12-03 12:56:49,288 [INFO] Gauge FARC1: no flooding 3.52
-2026-12-03 12:56:49,637 [INFO] Gauge TRRN2: no flooding 4.03
-2026-12-03 12:56:50,056 [INFO] Gauge WOOC1: no flooding 9.77
-2026-12-03 12:56:50,479 [INFO] Gauge CEMC1: no flooding 2.51
-2026-12-03 12:56:50,900 [INFO] Gauge GRDN2: no flooding 9.7
-2026-12-03 12:56:51,236 [INFO] Gauge CLEC1: no flooding 2.3
-2026-12-03 12:56:51,475 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-03 12:56:51,582 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-03 12:56:51,583 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=30
+2026-12-04 08:16:14,806 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-04 08:16:15,566 [INFO] NWS CA: 21 active alerts
+2026-12-04 08:16:15,749 [INFO] NWS NV: 4 active alerts
+2026-12-04 08:16:15,750 [INFO]   not Sierra: Flood Warning — Inyo, CA; San Bernardino, CA
+2026-12-04 08:16:15,750 [INFO]   not Sierra: Winter Storm Warning — Southeastern Elko County; Northern Lander County and Northern Eureka County; Southwest Elko County; South Central Elko C
+2026-12-04 08:16:15,750 [INFO]   not Sierra: Winter Storm Warning — Ruby Mountains and East Humboldt Range
+2026-12-04 08:16:15,750 [INFO]   not Sierra: Winter Storm Warning — Northern Elko County; White Pine County; Southern Lander County and Southern Eureka County
+2026-12-04 08:16:15,750 [INFO] NWS: 0 Sierra warning products in 0 hazards
+2026-12-04 08:16:16,304 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-04 08:16:16,564 [INFO] NIFC: 1 Nevada fires in the Sierra box
+2026-12-04 08:16:16,874 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-04 08:16:18,540 [INFO] Gauge MDSC1: no flooding 36.91
+2026-12-04 08:16:18,992 [INFO] Gauge OBBC1: no flooding 2.08
+2026-12-04 08:16:19,198 [INFO] Gauge HPIC1: no flooding 1.81
+2026-12-04 08:16:19,430 [INFO] Gauge POHC1: no flooding 2.17
+2026-12-04 08:16:19,610 [INFO] Gauge TRTC1: no flooding 2.55
+2026-12-04 08:16:19,812 [INFO] Gauge UTHC1: no flooding 5.55
+2026-12-04 08:16:19,979 [INFO] Gauge FARC1: no flooding 3.55
+2026-12-04 08:16:20,230 [INFO] Gauge TRRN2: no flooding 4.07
+2026-12-04 08:16:20,697 [INFO] Gauge WOOC1: no flooding 9.78
+2026-12-04 08:16:21,042 [INFO] Gauge CEMC1: no flooding 2.51
+2026-12-04 08:16:21,374 [INFO] Gauge GRDN2: no flooding 9.68
+2026-12-04 08:16:21,513 [INFO] Gauge CLEC1: no flooding 2.3
+2026-12-04 08:16:21,807 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-04 08:16:22,228 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-04 08:16:22,252 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=30
