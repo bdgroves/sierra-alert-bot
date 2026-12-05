@@ -1,25 +1,22 @@
-2026-12-05 16:31:42,775 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-05 16:31:43,155 [INFO] NWS CA: 13 active alerts
-2026-12-05 16:31:43,289 [INFO] NWS NV: 4 active alerts
-2026-12-05 16:31:43,290 [INFO]   not Sierra: Winter Storm Warning — Ruby Mountains and East Humboldt Range
-2026-12-05 16:31:43,290 [INFO]   not Sierra: Winter Storm Warning — Southeastern Elko County; Northern Lander County and Northern Eureka County; Southwest Elko County; South Central Elko C
-2026-12-05 16:31:43,290 [INFO]   not Sierra: Winter Storm Warning — Northern Elko County; White Pine County; Southern Lander County and Southern Eureka County
-2026-12-05 16:31:43,290 [INFO] NWS: 0 Sierra warning products in 0 hazards
-2026-12-05 16:31:43,802 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-05 16:31:44,010 [INFO] NIFC: 1 Nevada fires in the Sierra box
-2026-12-05 16:31:45,329 [ERROR] LSR fetch failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-2026-12-05 16:31:47,613 [INFO] Gauge MDSC1: no flooding 36.82
-2026-12-05 16:31:47,908 [INFO] Gauge OBBC1: no flooding 2.0
-2026-12-05 16:31:48,136 [INFO] Gauge HPIC1: no flooding 1.6
-2026-12-05 16:31:48,695 [INFO] Gauge POHC1: no flooding 2.02
-2026-12-05 16:31:49,323 [INFO] Gauge TRTC1: no flooding 2.55
-2026-12-05 16:31:49,620 [INFO] Gauge UTHC1: no flooding 5.51
-2026-12-05 16:31:50,014 [INFO] Gauge FARC1: no flooding 3.5
-2026-12-05 16:31:50,395 [INFO] Gauge TRRN2: no flooding 4.02
-2026-12-05 16:31:50,689 [INFO] Gauge WOOC1: no flooding 9.49
-2026-12-05 16:31:51,188 [INFO] Gauge CEMC1: no flooding 2.41
-2026-12-05 16:31:51,617 [INFO] Gauge GRDN2: no flooding 9.66
-2026-12-05 16:31:51,915 [INFO] Gauge CLEC1: no flooding 2.2
-2026-12-05 16:31:52,245 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-05 16:31:52,584 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-05 16:31:52,585 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=30
+2026-12-05 22:48:33,633 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-05 22:48:34,254 [INFO] NWS CA: 13 active alerts
+2026-12-05 22:48:34,413 [INFO] NWS NV: 0 active alerts
+2026-12-05 22:48:34,415 [INFO] NWS: 0 Sierra warning products in 0 hazards
+2026-12-05 22:48:34,834 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-05 22:48:35,016 [INFO] NIFC: 1 Nevada fires in the Sierra box
+2026-12-05 22:48:35,338 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-05 22:48:36,869 [INFO] Gauge MDSC1: no flooding 36.83
+2026-12-05 22:48:37,114 [INFO] Gauge OBBC1: no flooding 2.01
+2026-12-05 22:48:37,178 [INFO] Gauge HPIC1: no flooding 1.66
+2026-12-05 22:48:37,322 [INFO] Gauge POHC1: no flooding 1.95
+2026-12-05 22:48:37,502 [INFO] Gauge TRTC1: no flooding 2.55
+2026-12-05 22:48:37,599 [INFO] Gauge UTHC1: no flooding 5.49
+2026-12-05 22:48:37,768 [INFO] Gauge FARC1: no flooding 3.52
+2026-12-05 22:48:37,952 [INFO] Gauge TRRN2: no flooding 4.02
+2026-12-05 22:48:38,178 [INFO] Gauge WOOC1: no flooding 9.71
+2026-12-05 22:48:38,269 [INFO] Gauge CEMC1: no flooding 2.38
+2026-12-05 22:48:38,562 [INFO] Gauge GRDN2: no flooding 9.63
+2026-12-05 22:48:38,727 [INFO] Gauge CLEC1: no flooding 2.01
+2026-12-05 22:48:38,888 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-05 22:48:39,213 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-05 22:48:39,214 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=30
