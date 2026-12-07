@@ -1,22 +1,22 @@
-2026-12-06 21:20:37,311 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-06 21:20:37,775 [INFO] NWS CA: 16 active alerts
-2026-12-06 21:20:37,915 [INFO] NWS NV: 0 active alerts
-2026-12-06 21:20:37,916 [INFO] NWS: 0 Sierra warning products in 0 hazards
-2026-12-06 21:20:38,413 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-06 21:20:38,616 [INFO] NIFC: 1 Nevada fires in the Sierra box
-2026-12-06 21:21:08,788 [ERROR] LSR fetch failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /geojson/lsr.php?sts=2026-12-06T09%3A20%3A38Z&ets=2026-12-06T21%3A20%3A38Z (Caused by NewConnectionError("HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-2026-12-06 21:21:10,815 [INFO] Gauge MDSC1: no flooding 36.79
-2026-12-06 21:21:11,236 [INFO] Gauge OBBC1: no flooding 2.0
-2026-12-06 21:21:11,351 [INFO] Gauge HPIC1: no flooding 1.65
-2026-12-06 21:21:11,687 [INFO] Gauge POHC1: no flooding 1.97
-2026-12-06 21:21:12,074 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-06 21:21:12,272 [INFO] Gauge UTHC1: no flooding 5.47
-2026-12-06 21:21:12,560 [INFO] Gauge FARC1: no flooding 3.53
-2026-12-06 21:21:12,929 [INFO] Gauge TRRN2: no flooding 4.0
-2026-12-06 21:21:13,188 [INFO] Gauge WOOC1: no flooding 9.67
-2026-12-06 21:21:13,392 [INFO] Gauge CEMC1: no flooding 2.35
-2026-12-06 21:21:13,524 [INFO] Gauge GRDN2: no flooding 9.6
-2026-12-06 21:21:13,734 [INFO] Gauge CLEC1: no flooding 1.96
-2026-12-06 21:21:13,961 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-06 21:21:14,170 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-06 21:21:14,185 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=29
+2026-12-07 02:50:03,619 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-07 02:50:03,981 [INFO] NWS CA: 18 active alerts
+2026-12-07 02:50:04,090 [INFO] NWS NV: 0 active alerts
+2026-12-07 02:50:04,091 [INFO] NWS: 0 Sierra warning products in 0 hazards
+2026-12-07 02:50:04,566 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-07 02:50:04,776 [INFO] NIFC: 1 Nevada fires in the Sierra box
+2026-12-07 02:50:05,433 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-07 02:50:08,372 [INFO] Gauge MDSC1: no flooding 36.79
+2026-12-07 02:50:08,875 [INFO] Gauge OBBC1: no flooding 1.98
+2026-12-07 02:50:09,203 [INFO] Gauge HPIC1: no flooding 1.67
+2026-12-07 02:50:09,578 [INFO] Gauge POHC1: no flooding 1.96
+2026-12-07 02:50:10,098 [INFO] Gauge TRTC1: no flooding 2.54
+2026-12-07 02:50:10,493 [INFO] Gauge UTHC1: no flooding 5.47
+2026-12-07 02:50:10,772 [INFO] Gauge FARC1: no flooding 3.54
+2026-12-07 02:50:11,225 [INFO] Gauge TRRN2: no flooding 4.0
+2026-12-07 02:50:11,629 [INFO] Gauge WOOC1: no flooding 9.79
+2026-12-07 02:50:11,985 [INFO] Gauge CEMC1: no flooding 2.39
+2026-12-07 02:50:12,329 [INFO] Gauge GRDN2: no flooding 9.6
+2026-12-07 02:50:12,706 [INFO] Gauge CLEC1: no flooding 2.27
+2026-12-07 02:50:13,010 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-07 02:50:13,145 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-07 02:50:13,150 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=29
