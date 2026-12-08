@@ -1,22 +1,22 @@
-2026-12-08 03:01:27,704 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-08 03:01:28,065 [INFO] NWS CA: 19 active alerts
-2026-12-08 03:01:28,203 [INFO] NWS NV: 2 active alerts
-2026-12-08 03:01:28,204 [INFO] NWS: 0 Sierra warning products in 0 hazards
-2026-12-08 03:01:28,478 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-08 03:01:28,611 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-08 03:01:29,052 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-08 03:01:29,776 [INFO] Gauge MDSC1: no flooding 36.77
-2026-12-08 03:01:30,390 [INFO] Gauge OBBC1: no flooding 1.98
-2026-12-08 03:01:30,413 [INFO] Gauge HPIC1: no flooding 1.63
-2026-12-08 03:01:30,734 [INFO] Gauge POHC1: no flooding 1.85
-2026-12-08 03:01:30,763 [INFO] Gauge TRTC1: no flooding 2.55
-2026-12-08 03:01:30,795 [INFO] Gauge UTHC1: no flooding 5.47
-2026-12-08 03:01:30,823 [INFO] Gauge FARC1: no flooding 3.58
-2026-12-08 03:01:30,852 [INFO] Gauge TRRN2: no flooding 4.01
-2026-12-08 03:01:30,880 [INFO] Gauge WOOC1: no flooding 9.7
-2026-12-08 03:01:30,905 [INFO] Gauge CEMC1: no flooding 2.4
-2026-12-08 03:01:31,097 [INFO] Gauge GRDN2: no flooding 9.61
-2026-12-08 03:01:31,126 [INFO] Gauge CLEC1: no flooding 2.48
-2026-12-08 03:01:31,150 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-08 03:01:31,450 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-08 03:01:31,451 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=29
+2026-12-08 14:13:05,082 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-08 14:13:05,444 [INFO] NWS CA: 22 active alerts
+2026-12-08 14:13:05,548 [INFO] NWS NV: 2 active alerts
+2026-12-08 14:13:05,549 [INFO] NWS: 0 Sierra warning products in 0 hazards
+2026-12-08 14:13:05,744 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-08 14:13:05,874 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-08 14:13:06,053 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-08 14:13:06,653 [INFO] Gauge MDSC1: no flooding 36.75
+2026-12-08 14:13:06,676 [INFO] Gauge OBBC1: no flooding 1.98
+2026-12-08 14:13:06,698 [INFO] Gauge HPIC1: no flooding 1.48
+2026-12-08 14:13:06,723 [INFO] Gauge POHC1: no flooding 1.91
+2026-12-08 14:13:06,823 [INFO] Gauge TRTC1: no flooding 2.55
+2026-12-08 14:13:06,848 [INFO] Gauge UTHC1: no flooding 5.42
+2026-12-08 14:13:06,936 [INFO] Gauge FARC1: no flooding 3.57
+2026-12-08 14:13:07,071 [INFO] Gauge TRRN2: no flooding 4.08
+2026-12-08 14:13:07,254 [INFO] Gauge WOOC1: no flooding 9.54
+2026-12-08 14:13:07,283 [INFO] Gauge CEMC1: no flooding 2.26
+2026-12-08 14:13:07,308 [INFO] Gauge GRDN2: no flooding 9.66
+2026-12-08 14:13:07,453 [INFO] Gauge CLEC1: no flooding 1.96
+2026-12-08 14:13:07,564 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-08 14:13:07,679 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-08 14:13:07,680 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=29
