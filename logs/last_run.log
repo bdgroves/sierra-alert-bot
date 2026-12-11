@@ -1,28 +1,22 @@
-2026-12-10 18:58:45,718 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-10 18:58:46,202 [INFO] NWS CA: 14 active alerts
-2026-12-10 18:58:46,544 [INFO] NWS NV: 2 active alerts
-2026-12-10 18:58:46,545 [INFO] NWS: 0 Sierra warning products in 0 hazards
-2026-12-10 18:58:46,981 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-10 18:58:47,156 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-10 18:58:47,500 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-10 18:58:49,426 [INFO] Gauge MDSC1: no flooding 36.73
-2026-12-10 18:58:49,600 [INFO] Gauge OBBC1: no flooding 1.98
-2026-12-10 18:58:49,649 [INFO] Gauge HPIC1: no flooding 1.53
-2026-12-10 18:58:49,699 [INFO] Gauge POHC1: no flooding 1.84
-2026-12-10 18:58:49,855 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-10 18:58:49,987 [INFO] Gauge UTHC1: no flooding 5.45
-2026-12-10 18:58:50,173 [INFO] Gauge FARC1: no flooding 3.57
-2026-12-10 18:58:50,340 [INFO] Gauge TRRN2: no flooding 4.12
-2026-12-10 18:58:50,640 [INFO] Gauge WOOC1: no flooding 9.58
-2026-12-10 18:58:50,902 [INFO] Gauge CEMC1: no flooding 2.33
-2026-12-10 18:58:51,214 [INFO] Gauge GRDN2: no flooding 9.56
-2026-12-10 18:58:51,312 [INFO] Gauge CLEC1: no flooding 1.94
-2026-12-10 18:58:51,603 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-10 18:58:51,941 [INFO] USGS: 1 quakes M3.5+ in 24 h
-2026-12-10 18:58:51,943 [INFO] [standby] would post eq:ci41588184
-📳 M3.8 earthquake — 16 km E of Coso Junction, CA
-Thu 3:03 AM PST · 2 km deep · 2 felt reports
-https://earthquake.usgs.gov/earthquakes/eventpage/ci41588184
-#SierraNevada #earthquake
-
-2026-12-10 18:58:51,944 [INFO] Done. posted=1 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=30
+2026-12-11 09:39:56,859 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-11 09:39:57,225 [INFO] NWS CA: 18 active alerts
+2026-12-11 09:39:57,333 [INFO] NWS NV: 4 active alerts
+2026-12-11 09:39:57,334 [INFO] NWS: 0 Sierra warning products in 0 hazards
+2026-12-11 09:39:57,750 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-11 09:39:57,972 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-11 09:39:58,256 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-11 09:40:01,443 [INFO] Gauge MDSC1: no flooding 36.71
+2026-12-11 09:40:01,836 [INFO] Gauge OBBC1: no flooding 1.99
+2026-12-11 09:40:02,122 [INFO] Gauge HPIC1: no flooding 1.54
+2026-12-11 09:40:02,493 [INFO] Gauge POHC1: no flooding 1.87
+2026-12-11 09:40:02,813 [INFO] Gauge TRTC1: no flooding 2.54
+2026-12-11 09:40:03,245 [INFO] Gauge UTHC1: no flooding 5.41
+2026-12-11 09:40:03,594 [INFO] Gauge FARC1: no flooding 3.57
+2026-12-11 09:40:03,873 [INFO] Gauge TRRN2: no flooding 4.1
+2026-12-11 09:40:04,265 [INFO] Gauge WOOC1: no flooding 9.71
+2026-12-11 09:40:04,693 [INFO] Gauge CEMC1: no flooding 2.4
+2026-12-11 09:40:05,056 [INFO] Gauge GRDN2: no flooding 9.61
+2026-12-11 09:40:05,505 [INFO] Gauge CLEC1: no flooding 2.29
+2026-12-11 09:40:05,824 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-11 09:40:05,949 [INFO] USGS: 1 quakes M3.5+ in 24 h
+2026-12-11 09:40:05,950 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=30
