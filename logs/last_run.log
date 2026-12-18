@@ -1,24 +1,35 @@
-2026-12-18 16:49:04,449 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-18 16:49:04,998 [INFO] NWS CA: 46 active alerts
-2026-12-18 16:49:05,163 [INFO] NWS NV: 7 active alerts
-2026-12-18 16:49:05,163 [INFO]   not Sierra: High Wind Warning — Mojave Desert Slopes
-2026-12-18 16:49:05,164 [INFO]   not Sierra: High Wind Warning — Mineral and Southern Lyon Counties; Western Nevada Basin and Range including Pyramid Lake
-2026-12-18 16:49:05,164 [INFO] NWS: 4 Sierra warning products in 1 hazards
-2026-12-18 16:49:05,657 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-18 16:49:05,833 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-18 16:49:06,300 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-18 16:49:07,488 [INFO] Gauge MDSC1: no flooding 36.67
-2026-12-18 16:49:07,778 [INFO] Gauge OBBC1: no flooding 1.98
-2026-12-18 16:49:08,067 [INFO] Gauge HPIC1: no flooding 1.41
-2026-12-18 16:49:08,219 [INFO] Gauge POHC1: no flooding 1.71
-2026-12-18 16:49:08,402 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-18 16:49:08,619 [INFO] Gauge UTHC1: no flooding 5.37
-2026-12-18 16:49:08,931 [INFO] Gauge FARC1: no flooding 3.64
-2026-12-18 16:49:09,023 [INFO] Gauge TRRN2: no flooding 4.16
-2026-12-18 16:49:09,189 [INFO] Gauge WOOC1: no flooding 9.59
-2026-12-18 16:49:09,318 [INFO] Gauge CEMC1: no flooding 2.4
-2026-12-18 16:49:09,501 [INFO] Gauge GRDN2: no flooding 9.59
-2026-12-18 16:49:09,548 [INFO] Gauge CLEC1: no flooding 1.97
-2026-12-18 16:49:09,687 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-18 16:49:09,867 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-18 16:49:09,870 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=29
+2026-12-18 21:02:37,843 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-18 21:02:43,297 [INFO] NWS CA: 48 active alerts
+2026-12-18 21:02:43,386 [INFO] NWS NV: 7 active alerts
+2026-12-18 21:02:43,388 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
+2026-12-18 21:02:43,388 [INFO]   not Sierra: Winter Storm Warning — Central Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County
+2026-12-18 21:02:43,388 [INFO]   not Sierra: High Wind Warning — Mojave Desert Slopes
+2026-12-18 21:02:43,388 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
+2026-12-18 21:02:43,388 [INFO]   not Sierra: High Wind Warning — Northeast Siskiyou and Northwest Modoc Counties; Modoc County; Klamath Basin; Northern and Eastern Klamath County and We
+2026-12-18 21:02:43,388 [INFO]   not Sierra: High Wind Warning — Mineral and Southern Lyon Counties; Western Nevada Basin and Range including Pyramid Lake
+2026-12-18 21:02:43,388 [INFO] NWS: 8 Sierra warning products in 2 hazards
+2026-12-18 21:02:43,390 [INFO] [standby] would post sierra:KSTO.WS.W.0007.2026
+❄️ Winter Storm Warning
+Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft +more
+Until Mon 4 PM PST
+Moderate to Heavy snow above 3500 feet. Total snow accumulations between 2 and 8 inches above 3500…
+#SierraNevada
+
+2026-12-18 21:02:43,690 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-18 21:02:43,835 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-18 21:02:44,249 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-18 21:02:45,294 [INFO] Gauge MDSC1: no flooding 36.68
+2026-12-18 21:02:45,430 [INFO] Gauge OBBC1: no flooding 1.99
+2026-12-18 21:02:45,928 [INFO] Gauge HPIC1: no flooding 1.43
+2026-12-18 21:02:46,063 [INFO] Gauge POHC1: no flooding 1.69
+2026-12-18 21:02:46,350 [INFO] Gauge TRTC1: no flooding 2.54
+2026-12-18 21:02:46,407 [INFO] Gauge UTHC1: no flooding 5.35
+2026-12-18 21:02:46,976 [INFO] Gauge FARC1: no flooding 3.64
+2026-12-18 21:02:47,356 [INFO] Gauge TRRN2: no flooding 4.15
+2026-12-18 21:02:47,473 [INFO] Gauge WOOC1: no flooding 9.6
+2026-12-18 21:02:48,207 [INFO] Gauge CEMC1: no flooding 2.41
+2026-12-18 21:02:48,241 [INFO] Gauge GRDN2: no flooding 9.58
+2026-12-18 21:02:48,630 [INFO] Gauge CLEC1: no flooding 1.85
+2026-12-18 21:02:48,682 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-18 21:02:48,864 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-18 21:02:48,866 [INFO] Done. posted=1 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=32
