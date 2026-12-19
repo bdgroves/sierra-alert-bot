@@ -1,31 +1,35 @@
-2026-12-19 00:22:42,294 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-19 00:22:42,806 [INFO] NWS CA: 56 active alerts
-2026-12-19 00:22:43,033 [INFO] NWS NV: 6 active alerts
-2026-12-19 00:22:43,034 [INFO]   not Sierra: High Wind Warning — Coastal Del Norte; Interior Del Norte
-2026-12-19 00:22:43,034 [INFO]   not Sierra: High Wind Warning — Southwestern Humboldt
-2026-12-19 00:22:43,035 [INFO]   not Sierra: High Wind Warning — Northern Coastal Humboldt
-2026-12-19 00:22:43,035 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
-2026-12-19 00:22:43,035 [INFO]   not Sierra: Winter Storm Warning — Central Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County
-2026-12-19 00:22:43,035 [INFO]   not Sierra: High Wind Warning — Mojave Desert Slopes
-2026-12-19 00:22:43,035 [INFO]   not Sierra: High Wind Warning — Northeast Siskiyou and Northwest Modoc Counties; Modoc County; Klamath Basin; Northern and Eastern Klamath County and We
-2026-12-19 00:22:43,035 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
-2026-12-19 00:22:43,035 [INFO]   not Sierra: High Wind Warning — Mineral and Southern Lyon Counties; Western Nevada Basin and Range including Pyramid Lake
-2026-12-19 00:22:43,035 [INFO] NWS: 8 Sierra warning products in 2 hazards
-2026-12-19 00:22:43,426 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-19 00:22:43,608 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-19 00:22:44,010 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-19 00:22:45,411 [INFO] Gauge MDSC1: no flooding 36.68
-2026-12-19 00:22:45,471 [INFO] Gauge OBBC1: no flooding 1.99
-2026-12-19 00:22:45,637 [INFO] Gauge HPIC1: no flooding 1.42
-2026-12-19 00:22:45,891 [INFO] Gauge POHC1: no flooding 1.68
-2026-12-19 00:22:46,220 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-19 00:22:46,355 [INFO] Gauge UTHC1: no flooding 5.38
-2026-12-19 00:22:46,495 [INFO] Gauge FARC1: no flooding 3.64
-2026-12-19 00:22:46,692 [INFO] Gauge TRRN2: no flooding 4.16
-2026-12-19 00:22:46,834 [INFO] Gauge WOOC1: no flooding 9.75
-2026-12-19 00:22:47,176 [INFO] Gauge CEMC1: no flooding 2.38
-2026-12-19 00:22:47,394 [INFO] Gauge GRDN2: no flooding 9.58
-2026-12-19 00:22:47,571 [INFO] Gauge CLEC1: no flooding 1.92
-2026-12-19 00:22:47,803 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-19 00:22:48,004 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-19 00:22:48,005 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=32
+2026-12-19 05:39:41,215 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-19 05:39:41,665 [INFO] NWS CA: 57 active alerts
+2026-12-19 05:39:41,793 [INFO] NWS NV: 6 active alerts
+2026-12-19 05:39:41,793 [INFO]   not Sierra: Winter Storm Warning — Southeastern Interior Humboldt
+2026-12-19 05:39:41,793 [INFO]   not Sierra: Winter Storm Warning — Northeastern Interior Humboldt
+2026-12-19 05:39:41,793 [INFO]   not Sierra: Winter Storm Warning — Interior Del Norte
+2026-12-19 05:39:41,793 [INFO]   not Sierra: High Wind Warning — Northeast Siskiyou and Northwest Modoc Counties; Modoc County; Klamath Basin; Northern and Eastern Klamath County and We
+2026-12-19 05:39:41,793 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
+2026-12-19 05:39:41,793 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Interstate 5 Corridor
+2026-12-19 05:39:41,793 [INFO]   not Sierra: High Wind Warning — Mojave Desert Slopes
+2026-12-19 05:39:41,793 [INFO]   not Sierra: Winter Storm Warning — Central Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County
+2026-12-19 05:39:41,793 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
+2026-12-19 05:39:41,794 [INFO]   not Sierra: High Wind Warning — Coastal Del Norte; Interior Del Norte
+2026-12-19 05:39:41,794 [INFO]   not Sierra: High Wind Warning — Southwestern Humboldt
+2026-12-19 05:39:41,794 [INFO]   not Sierra: High Wind Warning — Northern Coastal Humboldt
+2026-12-19 05:39:41,794 [INFO]   not Sierra: High Wind Warning — Mineral and Southern Lyon Counties; Western Nevada Basin and Range including Pyramid Lake
+2026-12-19 05:39:41,794 [INFO] NWS: 7 Sierra warning products in 2 hazards
+2026-12-19 05:39:42,501 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-19 05:39:42,817 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-19 05:39:43,239 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-19 05:39:45,390 [INFO] Gauge MDSC1: no flooding 36.67
+2026-12-19 05:39:45,839 [INFO] Gauge OBBC1: no flooding 1.98
+2026-12-19 05:39:46,165 [INFO] Gauge HPIC1: no flooding 1.42
+2026-12-19 05:39:46,493 [INFO] Gauge POHC1: no flooding 1.7
+2026-12-19 05:39:46,832 [INFO] Gauge TRTC1: no flooding 2.54
+2026-12-19 05:39:47,157 [INFO] Gauge UTHC1: no flooding 5.37
+2026-12-19 05:39:47,496 [INFO] Gauge FARC1: no flooding 3.64
+2026-12-19 05:39:47,822 [INFO] Gauge TRRN2: no flooding 4.16
+2026-12-19 05:39:48,491 [INFO] Gauge WOOC1: no flooding 9.7
+2026-12-19 05:39:48,964 [INFO] Gauge CEMC1: no flooding 2.41
+2026-12-19 05:39:49,369 [INFO] Gauge GRDN2: no flooding 9.62
+2026-12-19 05:39:49,810 [INFO] Gauge CLEC1: no flooding 2.4
+2026-12-19 05:39:50,158 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-19 05:39:50,524 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-19 05:39:50,525 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=32
