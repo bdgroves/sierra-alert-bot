@@ -1,43 +1,44 @@
-2026-12-20 01:28:43,673 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-20 01:28:44,070 [INFO] NWS CA: 76 active alerts
-2026-12-20 01:28:44,185 [INFO] NWS NV: 11 active alerts
-2026-12-20 01:28:44,186 [INFO]   not Sierra: Winter Storm Warning — Southeastern Interior Humboldt
-2026-12-20 01:28:44,186 [INFO]   not Sierra: Winter Storm Warning — Southern Trinity
-2026-12-20 01:28:44,186 [INFO]   not Sierra: Winter Storm Warning — Northeastern Trinity
-2026-12-20 01:28:44,186 [INFO]   not Sierra: Winter Storm Warning — Northeastern Interior Humboldt
-2026-12-20 01:28:44,186 [INFO]   not Sierra: Winter Storm Warning — Interior Del Norte
-2026-12-20 01:28:44,186 [INFO]   not Sierra: Winter Storm Warning — South Central Siskiyou County; North Central and Southeast Siskiyou County
-2026-12-20 01:28:44,186 [INFO]   not Sierra: Winter Storm Warning — Central Siskiyou County
-2026-12-20 01:28:44,186 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
-2026-12-20 01:28:44,186 [INFO]   not Sierra: High Wind Warning — Northwestern Interior Mendocino; Southwestern Interior Mendocino; Southeastern Interior Mendocino
-2026-12-20 01:28:44,186 [INFO]   not Sierra: High Wind Warning — Coastal Del Norte; Interior Del Norte
-2026-12-20 01:28:44,186 [INFO]   not Sierra: High Wind Warning — Northern Coastal Humboldt
-2026-12-20 01:28:44,186 [INFO]   not Sierra: High Wind Warning — Coastal Mendocino
-2026-12-20 01:28:44,186 [INFO]   not Sierra: High Wind Warning — Southwestern Humboldt; Northeastern Interior Humboldt; Southeastern Interior Humboldt
-2026-12-20 01:28:44,186 [INFO]   not Sierra: High Wind Warning — Mojave Desert Slopes
-2026-12-20 01:28:44,186 [INFO]   not Sierra: High Wind Warning — Western Siskiyou County
-2026-12-20 01:28:44,186 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
-2026-12-20 01:28:44,186 [INFO]   not Sierra: High Wind Warning — Northeast Siskiyou and Northwest Modoc Counties; Modoc County; Klamath Basin; Northern and Eastern Klamath County and We
-2026-12-20 01:28:44,187 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Tehama County Coast Range Above 3000 ft
-2026-12-20 01:28:44,187 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Interstate 5 Corridor
-2026-12-20 01:28:44,187 [INFO]   not Sierra: High Wind Warning — Humboldt County; Northern Elko County; Southeastern Elko County; Ruby Mountains and East Humboldt Range; South Central E
-2026-12-20 01:28:44,187 [INFO]   not Sierra: High Wind Warning — Mineral and Southern Lyon Counties; Western Nevada Basin and Range including Pyramid Lake
-2026-12-20 01:28:44,187 [INFO] NWS: 1 Sierra warning products in 1 hazards
-2026-12-20 01:28:44,670 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-20 01:28:44,801 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-20 01:28:45,102 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-20 01:28:45,652 [INFO] Gauge MDSC1: no flooding 36.68
-2026-12-20 01:28:45,813 [INFO] Gauge OBBC1: no flooding 1.98
-2026-12-20 01:28:45,926 [INFO] Gauge HPIC1: no flooding 1.44
-2026-12-20 01:28:45,952 [INFO] Gauge POHC1: no flooding 1.7
-2026-12-20 01:28:45,974 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-20 01:28:46,004 [INFO] Gauge UTHC1: no flooding 5.37
-2026-12-20 01:28:46,029 [INFO] Gauge FARC1: no flooding 3.64
-2026-12-20 01:28:46,056 [INFO] Gauge TRRN2: no flooding 4.16
-2026-12-20 01:28:46,079 [INFO] Gauge WOOC1: no flooding 9.77
-2026-12-20 01:28:46,283 [INFO] Gauge CEMC1: no flooding 2.35
-2026-12-20 01:28:46,310 [INFO] Gauge GRDN2: no flooding 9.57
-2026-12-20 01:28:46,333 [INFO] Gauge CLEC1: no flooding 2.4
-2026-12-20 01:28:46,359 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-20 01:28:46,471 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-20 01:28:46,472 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=33
+2026-12-20 07:00:00,744 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-20 07:00:01,649 [INFO] NWS CA: 88 active alerts
+2026-12-20 07:00:03,710 [INFO] NWS NV: 12 active alerts
+2026-12-20 07:00:03,711 [INFO]   not Sierra: High Wind Warning — Mojave Desert Slopes
+2026-12-20 07:00:03,711 [INFO]   not Sierra: High Wind Warning — Western Antelope Valley Foothills
+2026-12-20 07:00:03,711 [INFO]   not Sierra: Winter Storm Warning — Northeastern Trinity
+2026-12-20 07:00:03,711 [INFO]   not Sierra: Winter Storm Warning — Northeastern Interior Humboldt
+2026-12-20 07:00:03,711 [INFO]   not Sierra: Winter Storm Warning — Southern Trinity
+2026-12-20 07:00:03,711 [INFO]   not Sierra: Winter Storm Warning — Interior Del Norte
+2026-12-20 07:00:03,711 [INFO]   not Sierra: Winter Storm Warning — Southeastern Interior Humboldt
+2026-12-20 07:00:03,711 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
+2026-12-20 07:00:03,711 [INFO]   not Sierra: Winter Storm Warning — Central Siskiyou County
+2026-12-20 07:00:03,711 [INFO]   not Sierra: Winter Storm Warning — South Central Siskiyou County; North Central and Southeast Siskiyou County
+2026-12-20 07:00:03,711 [INFO]   not Sierra: High Wind Warning — Northern Coastal Humboldt
+2026-12-20 07:00:03,711 [INFO]   not Sierra: High Wind Warning — Coastal Del Norte; Interior Del Norte
+2026-12-20 07:00:03,711 [INFO]   not Sierra: High Wind Warning — Northwestern Interior Mendocino; Southwestern Interior Mendocino; Southeastern Interior Mendocino
+2026-12-20 07:00:03,711 [INFO]   not Sierra: High Wind Warning — Coastal Mendocino
+2026-12-20 07:00:03,711 [INFO]   not Sierra: High Wind Warning — Southwestern Humboldt; Northeastern Interior Humboldt; Southeastern Interior Humboldt
+2026-12-20 07:00:03,711 [INFO]   not Sierra: High Wind Warning — Western Siskiyou County
+2026-12-20 07:00:03,711 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
+2026-12-20 07:00:03,711 [INFO]   not Sierra: High Wind Warning — Northeast Siskiyou and Northwest Modoc Counties; Modoc County; Klamath Basin; Northern and Eastern Klamath County and We
+2026-12-20 07:00:03,712 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Tehama County Coast Range Above 3000 ft
+2026-12-20 07:00:03,712 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Interstate 5 Corridor
+2026-12-20 07:00:03,712 [INFO]   not Sierra: High Wind Warning — Humboldt County; Northern Elko County; Southeastern Elko County; Ruby Mountains and East Humboldt Range; South Central E
+2026-12-20 07:00:03,712 [INFO]   not Sierra: High Wind Warning — Mineral and Southern Lyon Counties; Western Nevada Basin and Range including Pyramid Lake
+2026-12-20 07:00:03,712 [INFO] NWS: 1 Sierra warning products in 1 hazards
+2026-12-20 07:00:04,268 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-20 07:00:04,530 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-20 07:00:04,970 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-20 07:00:07,051 [INFO] Gauge MDSC1: no flooding 36.67
+2026-12-20 07:00:07,379 [INFO] Gauge OBBC1: no flooding 1.99
+2026-12-20 07:00:08,425 [INFO] Gauge HPIC1: no flooding 1.43
+2026-12-20 07:00:08,748 [INFO] Gauge POHC1: no flooding 1.72
+2026-12-20 07:00:09,146 [INFO] Gauge TRTC1: no flooding 2.55
+2026-12-20 07:00:09,476 [INFO] Gauge UTHC1: no flooding 5.37
+2026-12-20 07:00:09,947 [INFO] Gauge FARC1: no flooding 3.64
+2026-12-20 07:00:12,273 [INFO] Gauge TRRN2: no flooding 4.16
+2026-12-20 07:00:12,598 [INFO] Gauge WOOC1: no flooding 9.69
+2026-12-20 07:00:12,979 [INFO] Gauge CEMC1: no flooding 2.37
+2026-12-20 07:00:13,409 [INFO] Gauge GRDN2: no flooding 9.58
+2026-12-20 07:00:13,990 [INFO] Gauge CLEC1: no flooding 2.24
+2026-12-20 07:00:14,236 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-20 07:00:14,627 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-20 07:00:14,628 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=33
