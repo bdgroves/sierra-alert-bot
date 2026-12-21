@@ -1,40 +1,33 @@
-2026-12-21 06:27:00,133 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-21 06:27:00,667 [INFO] NWS CA: 105 active alerts
-2026-12-21 06:27:00,795 [INFO] NWS NV: 17 active alerts
-2026-12-21 06:27:00,796 [INFO]   not Sierra: High Wind Warning — Northeast Siskiyou and Northwest Modoc Counties; Modoc County; Klamath Basin; Northern and Eastern Klamath County and We
-2026-12-21 06:27:00,796 [INFO]   not Sierra: High Wind Warning — Mojave Desert Slopes
-2026-12-21 06:27:00,796 [INFO]   not Sierra: High Wind Warning — Santa Barbara County Interior Mountains; Southern Ventura County Mountains; Western San Gabriel Mountains and Highway 14
-2026-12-21 06:27:00,796 [INFO]   not Sierra: High Wind Warning — Santa Ynez Mountains Eastern Range
-2026-12-21 06:27:00,796 [INFO]   not Sierra: High Wind Warning — Western Antelope Valley Foothills
-2026-12-21 06:27:00,796 [INFO]   not Sierra: Winter Storm Warning — Northeastern Interior Humboldt
-2026-12-21 06:27:00,796 [INFO]   not Sierra: Winter Storm Warning — Northeastern Trinity
-2026-12-21 06:27:00,796 [INFO]   not Sierra: Winter Storm Warning — Southern Trinity
-2026-12-21 06:27:00,797 [INFO]   not Sierra: Winter Storm Warning — Interior Del Norte
-2026-12-21 06:27:00,797 [INFO]   not Sierra: Winter Storm Warning — Southeastern Interior Humboldt
-2026-12-21 06:27:00,797 [INFO]   not Sierra: Winter Storm Warning — Central Siskiyou County
-2026-12-21 06:27:00,797 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
-2026-12-21 06:27:00,797 [INFO]   not Sierra: Winter Storm Warning — South Central Siskiyou County; North Central and Southeast Siskiyou County
-2026-12-21 06:27:00,797 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Interstate 5 Corridor
-2026-12-21 06:27:00,797 [INFO]   not Sierra: High Wind Warning — Northern Elko County; Ruby Mountains and East Humboldt Range; South Central Elko County
-2026-12-21 06:27:00,797 [INFO]   not Sierra: High Wind Warning — Humboldt County
-2026-12-21 06:27:00,797 [INFO]   not Sierra: High Wind Warning — Southeastern Elko County
-2026-12-21 06:27:00,797 [INFO]   not Sierra: High Wind Warning — Mineral and Southern Lyon Counties; Western Nevada Basin and Range including Pyramid Lake
-2026-12-21 06:27:00,797 [INFO] NWS: 0 Sierra warning products in 0 hazards
-2026-12-21 06:27:01,485 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-21 06:27:01,640 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-21 06:27:02,097 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-21 06:27:03,343 [INFO] Gauge MDSC1: no flooding 36.73
-2026-12-21 06:27:03,379 [INFO] Gauge OBBC1: no flooding 2.0
-2026-12-21 06:27:03,405 [INFO] Gauge HPIC1: no flooding 1.51
-2026-12-21 06:27:03,548 [INFO] Gauge POHC1: no flooding 1.82
-2026-12-21 06:27:03,686 [INFO] Gauge TRTC1: no flooding 2.55
-2026-12-21 06:27:03,958 [INFO] Gauge UTHC1: no flooding 5.38
-2026-12-21 06:27:04,157 [INFO] Gauge FARC1: no flooding 3.71
-2026-12-21 06:27:04,469 [INFO] Gauge TRRN2: no flooding 4.38
-2026-12-21 06:27:04,504 [INFO] Gauge WOOC1: no flooding 9.7
-2026-12-21 06:27:04,536 [INFO] Gauge CEMC1: no flooding 2.42
-2026-12-21 06:27:04,790 [INFO] Gauge GRDN2: no flooding 9.61
-2026-12-21 06:27:05,160 [INFO] Gauge CLEC1: no flooding 2.22
-2026-12-21 06:27:05,285 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-21 06:27:05,643 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-21 06:27:05,670 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=33
+2026-12-21 16:02:36,790 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-21 16:02:37,329 [INFO] NWS CA: 97 active alerts
+2026-12-21 16:02:37,468 [INFO] NWS NV: 8 active alerts
+2026-12-21 16:02:37,469 [INFO]   not Sierra: Winter Storm Warning — Northeastern Interior Humboldt
+2026-12-21 16:02:37,470 [INFO]   not Sierra: Winter Storm Warning — Interior Del Norte
+2026-12-21 16:02:37,470 [INFO]   not Sierra: Winter Storm Warning — Southeastern Interior Humboldt
+2026-12-21 16:02:37,470 [INFO]   not Sierra: Winter Storm Warning — Southern Trinity
+2026-12-21 16:02:37,470 [INFO]   not Sierra: High Wind Warning — Mojave Desert Slopes
+2026-12-21 16:02:37,470 [INFO]   not Sierra: Winter Storm Warning — South Central Siskiyou County; North Central and Southeast Siskiyou County
+2026-12-21 16:02:37,470 [INFO]   not Sierra: Winter Storm Warning — Central Siskiyou County
+2026-12-21 16:02:37,470 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
+2026-12-21 16:02:37,470 [INFO]   not Sierra: High Wind Warning — Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; Southern Ventura County Mountains; Western 
+2026-12-21 16:02:37,470 [INFO]   not Sierra: High Wind Warning — Western Antelope Valley Foothills
+2026-12-21 16:02:37,470 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Interstate 5 Corridor
+2026-12-21 16:02:37,470 [INFO] NWS: 0 Sierra warning products in 0 hazards
+2026-12-21 16:02:37,930 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-21 16:02:38,305 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-21 16:03:08,397 [ERROR] LSR fetch failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /geojson/lsr.php?sts=2026-12-21T04%3A02%3A38Z&ets=2026-12-21T16%3A02%3A38Z (Caused by NewConnectionError("HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+2026-12-21 16:03:11,264 [INFO] Gauge MDSC1: no flooding 36.71
+2026-12-21 16:03:11,743 [INFO] Gauge OBBC1: no flooding 1.98
+2026-12-21 16:03:12,235 [INFO] Gauge HPIC1: obs not current 
+2026-12-21 16:03:12,626 [INFO] Gauge POHC1: no flooding 1.85
+2026-12-21 16:03:12,911 [INFO] Gauge TRTC1: no flooding 2.54
+2026-12-21 16:03:13,314 [INFO] Gauge UTHC1: no flooding 5.47
+2026-12-21 16:03:13,607 [INFO] Gauge FARC1: no flooding 3.7
+2026-12-21 16:03:13,962 [INFO] Gauge TRRN2: no flooding 4.27
+2026-12-21 16:03:14,426 [INFO] Gauge WOOC1: no flooding 9.56
+2026-12-21 16:03:14,813 [INFO] Gauge CEMC1: no flooding 2.36
+2026-12-21 16:03:15,217 [INFO] Gauge GRDN2: no flooding 9.63
+2026-12-21 16:03:15,506 [INFO] Gauge CLEC1: no flooding 2.15
+2026-12-21 16:03:15,908 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-21 16:03:16,047 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-21 16:03:16,049 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=32
