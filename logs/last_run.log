@@ -1,44 +1,45 @@
-2026-12-20 21:26:05,272 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-20 21:26:05,987 [INFO] NWS CA: 104 active alerts
-2026-12-20 21:26:06,127 [INFO] NWS NV: 16 active alerts
-2026-12-20 21:26:06,128 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Interstate 5 Corridor
-2026-12-20 21:26:06,128 [INFO]   not Sierra: High Wind Warning — Santa Barbara County Interior Mountains; Southern Ventura County Mountains; Western San Gabriel Mountains and Highway 14
-2026-12-20 21:26:06,128 [INFO]   not Sierra: High Wind Warning — Western Antelope Valley Foothills
-2026-12-20 21:26:06,128 [INFO]   not Sierra: High Wind Warning — Mojave Desert Slopes
-2026-12-20 21:26:06,128 [INFO]   not Sierra: High Wind Warning — Northeast Siskiyou and Northwest Modoc Counties; Modoc County; Klamath Basin; Northern and Eastern Klamath County and We
-2026-12-20 21:26:06,128 [INFO]   not Sierra: High Wind Warning — Western Siskiyou County; Central Siskiyou County
-2026-12-20 21:26:06,128 [INFO]   not Sierra: Winter Storm Warning — South Central Siskiyou County; North Central and Southeast Siskiyou County
-2026-12-20 21:26:06,128 [INFO]   not Sierra: Winter Storm Warning — Central Siskiyou County
-2026-12-20 21:26:06,129 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
-2026-12-20 21:26:06,129 [INFO]   not Sierra: Winter Storm Warning — Northeastern Trinity
-2026-12-20 21:26:06,129 [INFO]   not Sierra: Winter Storm Warning — Interior Del Norte
-2026-12-20 21:26:06,129 [INFO]   not Sierra: Winter Storm Warning — Southeastern Interior Humboldt
-2026-12-20 21:26:06,129 [INFO]   not Sierra: Winter Storm Warning — Southern Trinity
-2026-12-20 21:26:06,129 [INFO]   not Sierra: Winter Storm Warning — Northeastern Interior Humboldt
-2026-12-20 21:26:06,129 [INFO]   not Sierra: High Wind Warning — Northern Coastal Humboldt
-2026-12-20 21:26:06,129 [INFO]   not Sierra: High Wind Warning — Coastal Del Norte; Interior Del Norte
-2026-12-20 21:26:06,129 [INFO]   not Sierra: High Wind Warning — Northwestern Interior Mendocino; Southwestern Interior Mendocino; Southeastern Interior Mendocino
-2026-12-20 21:26:06,129 [INFO]   not Sierra: High Wind Warning — Southwestern Humboldt; Northeastern Interior Humboldt; Southeastern Interior Humboldt
-2026-12-20 21:26:06,129 [INFO]   not Sierra: High Wind Warning — Coastal Mendocino
-2026-12-20 21:26:06,129 [INFO]   not Sierra: High Wind Warning — Humboldt County; Southeastern Elko County
-2026-12-20 21:26:06,129 [INFO]   not Sierra: High Wind Warning — Northern Elko County; Ruby Mountains and East Humboldt Range; South Central Elko County
-2026-12-20 21:26:06,129 [INFO]   not Sierra: High Wind Warning — Mineral and Southern Lyon Counties; Western Nevada Basin and Range including Pyramid Lake
-2026-12-20 21:26:06,129 [INFO] NWS: 0 Sierra warning products in 0 hazards
-2026-12-20 21:26:06,698 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-20 21:26:06,950 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-20 21:26:07,224 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-20 21:26:09,349 [INFO] Gauge MDSC1: no flooding 36.68
-2026-12-20 21:26:09,621 [INFO] Gauge OBBC1: no flooding 1.99
-2026-12-20 21:26:09,754 [INFO] Gauge HPIC1: no flooding 1.5
-2026-12-20 21:26:10,034 [INFO] Gauge POHC1: no flooding 1.71
-2026-12-20 21:26:10,465 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-20 21:26:10,746 [INFO] Gauge UTHC1: no flooding 5.37
-2026-12-20 21:26:12,836 [INFO] Gauge FARC1: no flooding 3.64
-2026-12-20 21:26:13,127 [INFO] Gauge TRRN2: no flooding 4.16
-2026-12-20 21:26:13,368 [INFO] Gauge WOOC1: no flooding 9.66
-2026-12-20 21:26:13,643 [INFO] Gauge CEMC1: no flooding 2.32
-2026-12-20 21:26:13,984 [INFO] Gauge GRDN2: no flooding 9.59
-2026-12-20 21:26:14,336 [INFO] Gauge CLEC1: no flooding 2.13
-2026-12-20 21:26:14,479 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-20 21:26:16,009 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-20 21:26:16,011 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=33
+2026-12-21 00:39:54,297 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-21 00:39:54,946 [INFO] NWS CA: 109 active alerts
+2026-12-21 00:39:55,140 [INFO] NWS NV: 21 active alerts
+2026-12-21 00:39:55,141 [INFO]   not Sierra: High Wind Warning — Northeast Siskiyou and Northwest Modoc Counties; Modoc County; Klamath Basin; Northern and Eastern Klamath County and We
+2026-12-21 00:39:55,141 [INFO]   not Sierra: High Wind Warning — Western Siskiyou County; Central Siskiyou County
+2026-12-21 00:39:55,141 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Interstate 5 Corridor
+2026-12-21 00:39:55,141 [INFO]   not Sierra: High Wind Warning — Santa Barbara County Interior Mountains; Southern Ventura County Mountains; Western San Gabriel Mountains and Highway 14
+2026-12-21 00:39:55,141 [INFO]   not Sierra: High Wind Warning — Western Antelope Valley Foothills
+2026-12-21 00:39:55,141 [INFO]   not Sierra: High Wind Warning — Mojave Desert Slopes
+2026-12-21 00:39:55,141 [INFO]   not Sierra: Winter Storm Warning — Central Siskiyou County
+2026-12-21 00:39:55,141 [INFO]   not Sierra: Winter Storm Warning — South Central Siskiyou County; North Central and Southeast Siskiyou County
+2026-12-21 00:39:55,141 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
+2026-12-21 00:39:55,141 [INFO]   not Sierra: Winter Storm Warning — Northeastern Interior Humboldt
+2026-12-21 00:39:55,141 [INFO]   not Sierra: Winter Storm Warning — Southern Trinity
+2026-12-21 00:39:55,141 [INFO]   not Sierra: Winter Storm Warning — Interior Del Norte
+2026-12-21 00:39:55,141 [INFO]   not Sierra: Winter Storm Warning — Southeastern Interior Humboldt
+2026-12-21 00:39:55,141 [INFO]   not Sierra: Winter Storm Warning — Northeastern Trinity
+2026-12-21 00:39:55,141 [INFO]   not Sierra: High Wind Warning — Southwestern Humboldt; Northeastern Interior Humboldt; Southeastern Interior Humboldt
+2026-12-21 00:39:55,142 [INFO]   not Sierra: High Wind Warning — Coastal Mendocino
+2026-12-21 00:39:55,142 [INFO]   not Sierra: High Wind Warning — Northern Coastal Humboldt
+2026-12-21 00:39:55,142 [INFO]   not Sierra: High Wind Warning — Northwestern Interior Mendocino; Southwestern Interior Mendocino; Southeastern Interior Mendocino
+2026-12-21 00:39:55,142 [INFO]   not Sierra: High Wind Warning — Coastal Del Norte; Interior Del Norte
+2026-12-21 00:39:55,142 [INFO]   not Sierra: High Wind Warning — Northern Elko County; Ruby Mountains and East Humboldt Range; South Central Elko County
+2026-12-21 00:39:55,142 [INFO]   not Sierra: High Wind Warning — Humboldt County
+2026-12-21 00:39:55,142 [INFO]   not Sierra: High Wind Warning — Southeastern Elko County
+2026-12-21 00:39:55,142 [INFO]   not Sierra: High Wind Warning — Mineral and Southern Lyon Counties; Western Nevada Basin and Range including Pyramid Lake
+2026-12-21 00:39:55,142 [INFO] NWS: 0 Sierra warning products in 0 hazards
+2026-12-21 00:39:55,863 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-21 00:39:56,051 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-21 00:39:56,503 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-21 00:39:58,077 [INFO] Gauge MDSC1: no flooding 36.68
+2026-12-21 00:39:58,301 [INFO] Gauge OBBC1: no flooding 1.98
+2026-12-21 00:39:58,421 [INFO] Gauge HPIC1: no flooding 1.44
+2026-12-21 00:39:58,591 [INFO] Gauge POHC1: no flooding 1.71
+2026-12-21 00:39:58,771 [INFO] Gauge TRTC1: no flooding 2.55
+2026-12-21 00:39:58,871 [INFO] Gauge UTHC1: no flooding 5.37
+2026-12-21 00:39:59,139 [INFO] Gauge FARC1: no flooding 3.64
+2026-12-21 00:39:59,324 [INFO] Gauge TRRN2: no flooding 4.16
+2026-12-21 00:39:59,381 [INFO] Gauge WOOC1: no flooding 9.67
+2026-12-21 00:39:59,665 [INFO] Gauge CEMC1: no flooding 2.35
+2026-12-21 00:39:59,826 [INFO] Gauge GRDN2: no flooding 9.59
+2026-12-21 00:39:59,908 [INFO] Gauge CLEC1: no flooding 2.29
+2026-12-21 00:40:00,011 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-21 00:40:00,255 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-21 00:40:00,309 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=33
