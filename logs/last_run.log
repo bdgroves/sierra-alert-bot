@@ -1,33 +1,30 @@
-2026-12-22 03:47:47,983 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-22 03:47:49,621 [INFO] NWS CA: 90 active alerts
-2026-12-22 03:47:49,773 [INFO] NWS NV: 6 active alerts
-2026-12-22 03:47:49,774 [INFO]   not Sierra: High Wind Warning — Western Antelope Valley Foothills
-2026-12-22 03:47:49,775 [INFO]   not Sierra: High Wind Warning — Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; Southern Ventura County Mountains; Western 
-2026-12-22 03:47:49,775 [INFO]   not Sierra: Winter Storm Warning — Interior Del Norte
-2026-12-22 03:47:49,775 [INFO]   not Sierra: Winter Storm Warning — Southeastern Interior Humboldt
-2026-12-22 03:47:49,775 [INFO]   not Sierra: Winter Storm Warning — Northeastern Interior Humboldt
-2026-12-22 03:47:49,775 [INFO]   not Sierra: Extreme Cold Warning — Apple and Lucerne Valleys
-2026-12-22 03:47:49,775 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
-2026-12-22 03:47:49,775 [INFO]   not Sierra: Winter Storm Warning — Central Siskiyou County
-2026-12-22 03:47:49,775 [INFO]   not Sierra: Winter Storm Warning — South Central Siskiyou County; North Central and Southeast Siskiyou County
-2026-12-22 03:47:49,775 [INFO]   not Sierra: High Wind Warning — Mojave Desert Slopes
-2026-12-22 03:47:49,775 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Interstate 5 Corridor
-2026-12-22 03:47:49,775 [INFO] NWS: 0 Sierra warning products in 0 hazards
-2026-12-22 03:47:50,273 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-22 03:47:50,496 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-22 03:47:50,831 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-22 03:47:52,602 [INFO] Gauge MDSC1: no flooding 36.71
-2026-12-22 03:47:52,824 [INFO] Gauge OBBC1: no flooding 1.98
-2026-12-22 03:47:53,109 [INFO] Gauge HPIC1: no flooding 1.56
-2026-12-22 03:47:53,366 [INFO] Gauge POHC1: no flooding 1.81
-2026-12-22 03:47:53,681 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-22 03:47:53,828 [INFO] Gauge UTHC1: no flooding 5.52
-2026-12-22 03:47:54,113 [INFO] Gauge FARC1: no flooding 3.67
-2026-12-22 03:47:54,247 [INFO] Gauge TRRN2: no flooding 4.25
-2026-12-22 03:47:54,635 [INFO] Gauge WOOC1: no flooding 9.68
-2026-12-22 03:47:54,838 [INFO] Gauge CEMC1: no flooding 2.32
-2026-12-22 03:47:55,182 [INFO] Gauge GRDN2: no flooding 9.58
-2026-12-22 03:47:55,504 [INFO] Gauge CLEC1: no flooding 2.23
-2026-12-22 03:47:55,728 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-22 03:47:55,926 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-22 03:47:55,927 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=32
+2026-12-22 10:52:22,597 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-22 10:52:23,114 [INFO] NWS CA: 81 active alerts
+2026-12-22 10:52:23,337 [INFO] NWS NV: 6 active alerts
+2026-12-22 10:52:23,338 [INFO]   not Sierra: Extreme Cold Warning — Apple and Lucerne Valleys
+2026-12-22 10:52:23,338 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Interstate 5 Corridor
+2026-12-22 10:52:23,338 [INFO]   not Sierra: High Wind Warning — Mojave Desert Slopes
+2026-12-22 10:52:23,338 [INFO]   not Sierra: High Wind Warning — Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; Southern Ventura County Mountains; Western 
+2026-12-22 10:52:23,338 [INFO]   not Sierra: High Wind Warning — Western Antelope Valley Foothills
+2026-12-22 10:52:23,338 [INFO]   not Sierra: Winter Storm Warning — Interior Del Norte
+2026-12-22 10:52:23,339 [INFO]   not Sierra: Winter Storm Warning — Southeastern Interior Humboldt
+2026-12-22 10:52:23,339 [INFO]   not Sierra: Winter Storm Warning — Northeastern Interior Humboldt
+2026-12-22 10:52:23,339 [INFO] NWS: 0 Sierra warning products in 0 hazards
+2026-12-22 10:52:23,578 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-22 10:52:23,706 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-22 10:52:24,094 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-22 10:52:25,473 [INFO] Gauge MDSC1: no flooding 36.7
+2026-12-22 10:52:25,750 [INFO] Gauge OBBC1: no flooding 1.99
+2026-12-22 10:52:26,058 [INFO] Gauge HPIC1: no flooding 1.46
+2026-12-22 10:52:26,336 [INFO] Gauge POHC1: no flooding 1.81
+2026-12-22 10:52:26,756 [INFO] Gauge TRTC1: no flooding 2.55
+2026-12-22 10:52:26,955 [INFO] Gauge UTHC1: no flooding 5.47
+2026-12-22 10:52:27,239 [INFO] Gauge FARC1: no flooding 3.65
+2026-12-22 10:52:27,468 [INFO] Gauge TRRN2: no flooding 4.22
+2026-12-22 10:52:27,619 [INFO] Gauge WOOC1: no flooding 9.62
+2026-12-22 10:52:27,756 [INFO] Gauge CEMC1: no flooding 2.31
+2026-12-22 10:52:28,046 [INFO] Gauge GRDN2: no flooding 9.57
+2026-12-22 10:52:28,326 [INFO] Gauge CLEC1: no flooding 1.98
+2026-12-22 10:52:28,475 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-22 10:52:28,651 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-22 10:52:28,653 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=32
