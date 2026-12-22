@@ -1,27 +1,28 @@
-2026-12-22 17:55:30,537 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-22 17:55:31,475 [INFO] NWS CA: 55 active alerts
-2026-12-22 17:55:31,883 [INFO] NWS NV: 7 active alerts
-2026-12-22 17:55:31,884 [INFO]   not Sierra: High Wind Warning — Mojave Desert Slopes
-2026-12-22 17:55:31,884 [INFO]   not Sierra: Extreme Cold Warning — Southern Salinas Valley/Arroyo Seco and Lake San Antonio
-2026-12-22 17:55:31,884 [INFO]   not Sierra: High Wind Warning — Western Antelope Valley Foothills
-2026-12-22 17:55:31,884 [INFO]   not Sierra: High Wind Warning — Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; Southern Ventura County Mountains; Western 
-2026-12-22 17:55:31,884 [INFO]   not Sierra: Extreme Cold Warning — Northern Elko County; Ruby Mountains and East Humboldt Range; White Pine County; Southern Lander County and Southern Eur
-2026-12-22 17:55:31,884 [INFO] NWS: 0 Sierra warning products in 0 hazards
-2026-12-22 17:55:32,849 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-22 17:55:33,055 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-22 17:55:33,568 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-22 17:55:34,894 [INFO] Gauge MDSC1: no flooding 36.69
-2026-12-22 17:55:35,168 [INFO] Gauge OBBC1: no flooding 1.98
-2026-12-22 17:55:35,339 [INFO] Gauge HPIC1: no flooding 1.23
-2026-12-22 17:55:35,700 [INFO] Gauge POHC1: no flooding 1.75
-2026-12-22 17:55:35,852 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-22 17:55:36,007 [INFO] Gauge UTHC1: no flooding 5.49
-2026-12-22 17:55:36,296 [INFO] Gauge FARC1: no flooding 3.62
-2026-12-22 17:55:36,404 [INFO] Gauge TRRN2: no flooding 4.18
-2026-12-22 17:55:36,502 [INFO] Gauge WOOC1: no flooding 9.85
-2026-12-22 17:55:36,681 [INFO] Gauge CEMC1: no flooding 2.2
-2026-12-22 17:55:36,735 [INFO] Gauge GRDN2: no flooding 9.72
-2026-12-22 17:55:36,783 [INFO] Gauge CLEC1: no flooding 1.65
-2026-12-22 17:55:37,073 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-22 17:55:37,443 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-22 17:55:37,479 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=32
+2026-12-22 22:55:47,873 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-22 22:55:48,788 [INFO] NWS CA: 67 active alerts
+2026-12-22 22:55:49,040 [INFO] NWS NV: 8 active alerts
+2026-12-22 22:55:49,041 [INFO]   not Sierra: Extreme Cold Warning — Apple and Lucerne Valleys
+2026-12-22 22:55:49,041 [INFO]   not Sierra: Extreme Cold Warning — Antelope Valley
+2026-12-22 22:55:49,041 [INFO]   not Sierra: High Wind Warning — Western Antelope Valley Foothills
+2026-12-22 22:55:49,041 [INFO]   not Sierra: High Wind Warning — Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; Southern Ventura County Mountains; Western 
+2026-12-22 22:55:49,041 [INFO]   not Sierra: Extreme Cold Warning — Southern Salinas Valley/Arroyo Seco and Lake San Antonio
+2026-12-22 22:55:49,042 [INFO]   not Sierra: Extreme Cold Warning — Northern Elko County; Ruby Mountains and East Humboldt Range; White Pine County; Southern Lander County and Southern Eur
+2026-12-22 22:55:49,042 [INFO] NWS: 0 Sierra warning products in 0 hazards
+2026-12-22 22:55:49,409 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-22 22:55:49,647 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-22 22:55:49,988 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-22 22:55:51,400 [INFO] Gauge MDSC1: no flooding 36.68
+2026-12-22 22:55:51,693 [INFO] Gauge OBBC1: no flooding 1.99
+2026-12-22 22:55:51,949 [INFO] Gauge HPIC1: no flooding 1.38
+2026-12-22 22:55:52,096 [INFO] Gauge POHC1: no flooding 1.66
+2026-12-22 22:55:52,384 [INFO] Gauge TRTC1: no flooding 2.54
+2026-12-22 22:55:52,600 [INFO] Gauge UTHC1: no flooding 5.5
+2026-12-22 22:55:52,799 [INFO] Gauge FARC1: no flooding 3.69
+2026-12-22 22:55:53,012 [INFO] Gauge TRRN2: no flooding 4.19
+2026-12-22 22:55:53,207 [INFO] Gauge WOOC1: no flooding 9.68
+2026-12-22 22:55:53,351 [INFO] Gauge CEMC1: no flooding 2.17
+2026-12-22 22:55:53,547 [INFO] Gauge GRDN2: no flooding 9.51
+2026-12-22 22:55:53,837 [INFO] Gauge CLEC1: no flooding 1.76
+2026-12-22 22:55:53,994 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-22 22:55:54,183 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-22 22:55:54,184 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=32
