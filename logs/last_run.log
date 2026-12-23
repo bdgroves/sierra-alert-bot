@@ -1,26 +1,32 @@
-2026-12-23 10:25:40,107 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-23 10:25:40,525 [INFO] NWS CA: 57 active alerts
-2026-12-23 10:25:40,653 [INFO] NWS NV: 5 active alerts
-2026-12-23 10:25:40,654 [INFO]   not Sierra: Extreme Cold Warning — Southern Salinas Valley/Arroyo Seco and Lake San Antonio
-2026-12-23 10:25:40,654 [INFO]   not Sierra: Extreme Cold Warning — Apple and Lucerne Valleys
-2026-12-23 10:25:40,654 [INFO]   not Sierra: Extreme Cold Warning — Antelope Valley
-2026-12-23 10:25:40,654 [INFO]   not Sierra: Extreme Cold Warning — Northern Elko County; Ruby Mountains and East Humboldt Range; White Pine County; Southern Lander County and Southern Eur
-2026-12-23 10:25:40,655 [INFO] NWS: 0 Sierra warning products in 0 hazards
-2026-12-23 10:25:41,084 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-23 10:25:41,455 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-23 10:25:41,853 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-23 10:25:43,126 [INFO] Gauge MDSC1: no flooding 36.67
-2026-12-23 10:25:43,334 [INFO] Gauge OBBC1: no flooding 1.98
-2026-12-23 10:25:43,489 [INFO] Gauge HPIC1: no flooding 1.48
-2026-12-23 10:25:43,658 [INFO] Gauge POHC1: no flooding 1.77
-2026-12-23 10:25:43,821 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-23 10:25:43,978 [INFO] Gauge UTHC1: no flooding 5.45
-2026-12-23 10:25:44,188 [INFO] Gauge FARC1: no flooding 3.59
-2026-12-23 10:25:44,595 [INFO] Gauge TRRN2: no flooding 4.17
-2026-12-23 10:25:45,060 [INFO] Gauge WOOC1: no flooding 10.18
-2026-12-23 10:25:45,304 [INFO] Gauge CEMC1: no flooding 2.07
-2026-12-23 10:25:45,333 [INFO] Gauge GRDN2: no flooding 9.79
-2026-12-23 10:25:45,615 [INFO] Gauge CLEC1: no flooding 1.99
-2026-12-23 10:25:45,758 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-23 10:25:46,094 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-23 10:25:46,096 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=32
+2026-12-23 17:30:40,154 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-23 17:30:41,679 [INFO] NWS CA: 45 active alerts
+2026-12-23 17:30:41,816 [INFO] NWS NV: 3 active alerts
+2026-12-23 17:30:41,817 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area an
+2026-12-23 17:30:41,817 [INFO]   not Sierra: High Wind Warning — Interior Del Norte
+2026-12-23 17:30:41,817 [INFO]   not Sierra: High Wind Warning — Coastal Del Norte
+2026-12-23 17:30:41,817 [INFO] NWS: 1 Sierra warning products in 1 hazards
+2026-12-23 17:30:41,818 [INFO] [standby] would post sierra:KSTO.WS.W.0008.2026
+❄️ Winter Storm Warning
+Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft +more
+Until Sun 10 AM PST
+Heavy snow expected. For the Sierra and southern Cascades, total snow accumulations of 1 to 3 feet…
+#SierraNevada
+
+2026-12-23 17:30:42,374 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-23 17:30:42,684 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-23 17:30:43,131 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-23 17:30:47,722 [INFO] Gauge MDSC1: no flooding 36.66
+2026-12-23 17:30:48,107 [INFO] Gauge OBBC1: no flooding 1.99
+2026-12-23 17:30:48,348 [INFO] Gauge HPIC1: no flooding 1.4
+2026-12-23 17:30:48,593 [INFO] Gauge POHC1: no flooding 1.75
+2026-12-23 17:30:48,793 [INFO] Gauge TRTC1: no flooding 2.55
+2026-12-23 17:30:48,973 [INFO] Gauge UTHC1: no flooding 5.48
+2026-12-23 17:30:49,437 [INFO] Gauge FARC1: no flooding 3.62
+2026-12-23 17:30:49,729 [INFO] Gauge TRRN2: no flooding 4.08
+2026-12-23 17:30:49,918 [INFO] Gauge WOOC1: no flooding 10.39
+2026-12-23 17:30:50,215 [INFO] Gauge CEMC1: no flooding 2.31
+2026-12-23 17:30:50,460 [INFO] Gauge GRDN2: no flooding 9.75
+2026-12-23 17:30:50,713 [INFO] Gauge CLEC1: no flooding 1.75
+2026-12-23 17:30:50,970 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-23 17:30:51,186 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-23 17:30:51,187 [INFO] Done. posted=1 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=33
