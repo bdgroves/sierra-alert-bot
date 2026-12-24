@@ -1,27 +1,27 @@
-2026-12-24 09:28:48,605 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-24 09:28:49,015 [INFO] NWS CA: 54 active alerts
-2026-12-24 09:28:49,125 [INFO] NWS NV: 5 active alerts
-2026-12-24 09:28:49,126 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County
-2026-12-24 09:28:49,126 [INFO]   not Sierra: Winter Storm Warning — Southern Trinity; Northwestern and Central Trinity; Northeastern Trinity
-2026-12-24 09:28:49,126 [INFO]   not Sierra: High Wind Warning — Coastal Del Norte; Interior Del Norte
-2026-12-24 09:28:49,126 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
-2026-12-24 09:28:49,126 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area an
-2026-12-24 09:28:49,126 [INFO] NWS: 1 Sierra warning products in 1 hazards
-2026-12-24 09:28:49,672 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-24 09:28:49,936 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-24 09:28:51,473 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-24 09:28:54,286 [INFO] Gauge MDSC1: no flooding 36.66
-2026-12-24 09:28:54,596 [INFO] Gauge OBBC1: no flooding 2.0
-2026-12-24 09:28:54,871 [INFO] Gauge HPIC1: no flooding 1.58
-2026-12-24 09:28:55,174 [INFO] Gauge POHC1: no flooding 1.8
-2026-12-24 09:28:55,445 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-24 09:28:55,807 [INFO] Gauge UTHC1: no flooding 5.47
-2026-12-24 09:28:56,129 [INFO] Gauge FARC1: no flooding 3.65
-2026-12-24 09:28:56,434 [INFO] Gauge TRRN2: no flooding 4.1
-2026-12-24 09:28:56,767 [INFO] Gauge WOOC1: no flooding 9.71
-2026-12-24 09:28:57,431 [INFO] Gauge CEMC1: no flooding 2.33
-2026-12-24 09:28:57,836 [INFO] Gauge GRDN2: no flooding 9.74
-2026-12-24 09:28:58,258 [INFO] Gauge CLEC1: no flooding 2.16
-2026-12-24 09:28:58,618 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-24 09:28:58,740 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-24 09:28:58,741 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=33
+2026-12-24 16:47:13,525 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-24 16:47:14,296 [INFO] NWS CA: 47 active alerts
+2026-12-24 16:47:14,667 [INFO] NWS NV: 4 active alerts
+2026-12-24 16:47:14,668 [INFO]   not Sierra: Winter Storm Warning — Southern Trinity; Northwestern and Central Trinity; Northeastern Trinity
+2026-12-24 16:47:14,668 [INFO]   not Sierra: High Wind Warning — Coastal Del Norte; Interior Del Norte
+2026-12-24 16:47:14,668 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County
+2026-12-24 16:47:14,668 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
+2026-12-24 16:47:14,668 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area an
+2026-12-24 16:47:14,668 [INFO] NWS: 1 Sierra warning products in 1 hazards
+2026-12-24 16:47:15,220 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-24 16:47:15,374 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-24 16:47:16,169 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-24 16:47:17,640 [INFO] Gauge MDSC1: no flooding 36.66
+2026-12-24 16:47:17,899 [INFO] Gauge OBBC1: no flooding 1.98
+2026-12-24 16:47:17,951 [INFO] Gauge HPIC1: no flooding 1.48
+2026-12-24 16:47:18,156 [INFO] Gauge POHC1: no flooding 1.82
+2026-12-24 16:47:18,289 [INFO] Gauge TRTC1: no flooding 2.54
+2026-12-24 16:47:18,348 [INFO] Gauge UTHC1: no flooding 5.47
+2026-12-24 16:47:18,690 [INFO] Gauge FARC1: no flooding 3.58
+2026-12-24 16:47:18,747 [INFO] Gauge TRRN2: no flooding 4.18
+2026-12-24 16:47:19,028 [INFO] Gauge WOOC1: no flooding 9.66
+2026-12-24 16:47:19,169 [INFO] Gauge CEMC1: no flooding 2.35
+2026-12-24 16:47:19,460 [INFO] Gauge GRDN2: no flooding 9.73
+2026-12-24 16:47:19,580 [INFO] Gauge CLEC1: no flooding 2.13
+2026-12-24 16:47:19,726 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-24 16:47:20,012 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-24 16:47:20,014 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=33
