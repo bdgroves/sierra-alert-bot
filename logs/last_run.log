@@ -1,26 +1,26 @@
-2026-12-25 21:30:09,171 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-25 21:30:10,269 [INFO] NWS CA: 53 active alerts
-2026-12-25 21:30:10,643 [INFO] NWS NV: 2 active alerts
-2026-12-25 21:30:10,645 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area an
-2026-12-25 21:30:10,646 [INFO]   not Sierra: Winter Storm Warning — Northeastern Trinity
-2026-12-25 21:30:10,646 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County
-2026-12-25 21:30:10,646 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
-2026-12-25 21:30:10,646 [INFO] NWS: 0 Sierra warning products in 0 hazards
-2026-12-25 21:30:11,130 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-25 21:30:11,285 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-25 21:30:11,648 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-25 21:30:13,830 [INFO] Gauge MDSC1: no flooding 36.7
-2026-12-25 21:30:14,254 [INFO] Gauge OBBC1: no flooding 2.01
-2026-12-25 21:30:14,458 [INFO] Gauge HPIC1: no flooding 1.53
-2026-12-25 21:30:14,782 [INFO] Gauge POHC1: no flooding 1.8
-2026-12-25 21:30:15,055 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-25 21:30:15,209 [INFO] Gauge UTHC1: no flooding 5.48
-2026-12-25 21:30:15,581 [INFO] Gauge FARC1: no flooding 3.53
-2026-12-25 21:30:15,943 [INFO] Gauge TRRN2: no flooding 4.14
-2026-12-25 21:30:16,265 [INFO] Gauge WOOC1: no flooding 9.65
-2026-12-25 21:30:16,475 [INFO] Gauge CEMC1: no flooding 2.45
-2026-12-25 21:30:16,794 [INFO] Gauge GRDN2: no flooding 9.66
-2026-12-25 21:30:17,729 [INFO] Gauge CLEC1: no flooding 2.15
-2026-12-25 21:30:18,079 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-25 21:30:18,325 [INFO] USGS: 1 quakes M3.5+ in 24 h
-2026-12-25 21:30:18,327 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=36
+2026-12-26 01:38:54,906 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-26 01:38:55,402 [INFO] NWS CA: 52 active alerts
+2026-12-26 01:38:55,568 [INFO] NWS NV: 2 active alerts
+2026-12-26 01:38:55,570 [INFO]   not Sierra: Winter Storm Warning — Northeastern Trinity
+2026-12-26 01:38:55,570 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County
+2026-12-26 01:38:55,570 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
+2026-12-26 01:38:55,570 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area an
+2026-12-26 01:38:55,570 [INFO] NWS: 0 Sierra warning products in 0 hazards
+2026-12-26 01:38:55,802 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-26 01:38:56,002 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-26 01:38:56,479 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-26 01:38:57,678 [INFO] Gauge MDSC1: no flooding 36.7
+2026-12-26 01:38:57,893 [INFO] Gauge OBBC1: no flooding 1.99
+2026-12-26 01:38:57,992 [INFO] Gauge HPIC1: no flooding 1.54
+2026-12-26 01:38:58,089 [INFO] Gauge POHC1: no flooding 1.8
+2026-12-26 01:38:58,224 [INFO] Gauge TRTC1: no flooding 2.54
+2026-12-26 01:38:58,371 [INFO] Gauge UTHC1: no flooding 5.47
+2026-12-26 01:38:58,506 [INFO] Gauge FARC1: no flooding 3.54
+2026-12-26 01:38:58,730 [INFO] Gauge TRRN2: no flooding 4.1
+2026-12-26 01:38:58,867 [INFO] Gauge WOOC1: no flooding 9.66
+2026-12-26 01:38:58,967 [INFO] Gauge CEMC1: no flooding 2.42
+2026-12-26 01:38:59,247 [INFO] Gauge GRDN2: no flooding 9.62
+2026-12-26 01:38:59,384 [INFO] Gauge CLEC1: no flooding 2.25
+2026-12-26 01:38:59,580 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-26 01:38:59,877 [INFO] USGS: 1 quakes M3.5+ in 24 h
+2026-12-26 01:38:59,878 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=36
