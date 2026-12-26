@@ -1,34 +1,25 @@
-2026-12-26 14:50:15,648 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-26 14:50:16,085 [INFO] NWS CA: 50 active alerts
-2026-12-26 14:50:16,570 [INFO] NWS NV: 4 active alerts
-2026-12-26 14:50:16,571 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
-2026-12-26 14:50:16,571 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County
-2026-12-26 14:50:16,571 [INFO]   not Sierra: Winter Storm Warning — Northeastern Trinity
-2026-12-26 14:50:16,571 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area an
-2026-12-26 14:50:16,571 [INFO] NWS: 1 Sierra warning products in 1 hazards
-2026-12-26 14:50:16,572 [INFO] [standby] would post sierra:AvalancheWarning.20261226
-🏔️ Avalanche Warning
-Greater Lake Tahoe Area
-Until Sun 5:30 AM PST
-HIGH avalanche danger exists for the backcountry Saturday and Saturday night.
-https://alerts.weather.gov/
-#SierraNevada
-
-2026-12-26 14:50:16,913 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-26 14:50:17,031 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-26 14:50:18,284 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-26 14:50:18,828 [INFO] Gauge MDSC1: no flooding 36.7
-2026-12-26 14:50:18,937 [INFO] Gauge OBBC1: no flooding 1.99
-2026-12-26 14:50:18,960 [INFO] Gauge HPIC1: no flooding 1.44
-2026-12-26 14:50:18,982 [INFO] Gauge POHC1: no flooding 1.76
-2026-12-26 14:50:19,006 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-26 14:50:19,029 [INFO] Gauge UTHC1: no flooding 5.47
-2026-12-26 14:50:19,051 [INFO] Gauge FARC1: no flooding 3.52
-2026-12-26 14:50:19,153 [INFO] Gauge TRRN2: no flooding 4.08
-2026-12-26 14:50:19,179 [INFO] Gauge WOOC1: no flooding 9.66
-2026-12-26 14:50:19,203 [INFO] Gauge CEMC1: no flooding 2.42
-2026-12-26 14:50:19,333 [INFO] Gauge GRDN2: no flooding 9.65
-2026-12-26 14:50:19,357 [INFO] Gauge CLEC1: no flooding 2.06
-2026-12-26 14:50:19,461 [INFO] Gauge EWBC1: no flooding 2.47
-2026-12-26 14:50:19,563 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-26 14:50:19,564 [INFO] Done. posted=1 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=37
+2026-12-26 19:22:04,110 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-26 19:22:04,410 [INFO] NWS CA: 53 active alerts
+2026-12-26 19:22:04,538 [INFO] NWS NV: 4 active alerts
+2026-12-26 19:22:04,539 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County
+2026-12-26 19:22:04,539 [INFO]   not Sierra: Winter Storm Warning — Northeastern Trinity
+2026-12-26 19:22:04,539 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area an
+2026-12-26 19:22:04,539 [INFO] NWS: 1 Sierra warning products in 1 hazards
+2026-12-26 19:22:05,177 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-26 19:22:05,401 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-26 19:22:05,951 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-26 19:22:07,983 [INFO] Gauge MDSC1: no flooding 36.7
+2026-12-26 19:22:08,312 [INFO] Gauge OBBC1: no flooding 2.0
+2026-12-26 19:22:08,609 [INFO] Gauge HPIC1: no flooding 1.47
+2026-12-26 19:22:09,056 [INFO] Gauge POHC1: no flooding 1.74
+2026-12-26 19:22:09,410 [INFO] Gauge TRTC1: no flooding 2.54
+2026-12-26 19:22:09,773 [INFO] Gauge UTHC1: no flooding 5.47
+2026-12-26 19:22:10,101 [INFO] Gauge FARC1: no flooding 3.49
+2026-12-26 19:22:10,638 [INFO] Gauge TRRN2: no flooding 4.08
+2026-12-26 19:22:10,962 [INFO] Gauge WOOC1: no flooding 9.67
+2026-12-26 19:22:11,325 [INFO] Gauge CEMC1: no flooding 2.42
+2026-12-26 19:22:11,721 [INFO] Gauge GRDN2: no flooding 9.58
+2026-12-26 19:22:12,120 [INFO] Gauge CLEC1: no flooding 2.07
+2026-12-26 19:22:12,366 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-26 19:22:12,453 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-26 19:22:12,454 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=37
