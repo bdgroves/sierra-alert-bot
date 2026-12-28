@@ -1,41 +1,35 @@
-2026-12-27 20:57:30,571 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-27 20:57:31,135 [INFO] NWS CA: 66 active alerts
-2026-12-27 20:57:31,353 [INFO] NWS NV: 4 active alerts
-2026-12-27 20:57:31,354 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
-2026-12-27 20:57:31,354 [INFO] NWS: 0 Sierra warning products in 0 hazards
-2026-12-27 20:57:31,814 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-27 20:57:31,973 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-27 20:57:32,430 [INFO] [standby] would post lsr:STO:2026-12-27T14:11:00Z:SNOW:3 E Twin Bridges
+2026-12-28 00:53:08,847 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-28 00:53:10,875 [INFO] NWS CA: 67 active alerts
+2026-12-28 00:53:11,052 [INFO] NWS NV: 4 active alerts
+2026-12-28 00:53:11,053 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
+2026-12-28 00:53:11,053 [INFO] NWS: 0 Sierra warning products in 0 hazards
+2026-12-28 00:53:11,453 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-28 00:53:11,591 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-28 00:53:13,044 [INFO] [standby] would post lsr:REV:2026-12-27T15:21:00Z:SNOW:Mt. Rose Ski Base
 ❄️ Spotter report: 26" of snow
-3 E Twin Bridges, El Dorado Co. CA · Sun 6:11 AM PST
-Sierra at Tahoe Ski Resort recorded a 24 hour snowfall total of 26 inches at the summit (8852 feet in elevation) and 15 inches at the base (
+Mt. Rose Ski Base, Washoe Co. NV · Sun 7:21 AM PST
+24-26" of new snow reported at Mt. Rose ski resort for the last 24 hours.
 #SierraNevada
 
-2026-12-27 20:57:32,430 [INFO] [standby] would post lsr:STO:2026-12-27T17:00:00Z:SNOW:Kingvale
-❄️ Spotter report: 24" of snow
-Kingvale, Nevada Co. CA · Sun 9 AM PST
-Caltrans District 3 recorded a 24 hour snowfall total of 24 inches at Kingvale (6093 feet in elevation).
-#SierraNevada
-
-2026-12-27 20:57:32,431 [INFO] [standby] would post lsr:STO:2026-12-27T13:14:00Z:SNOW:2 E Pinecrest
+2026-12-28 00:53:13,045 [INFO] [standby] would post lsr:REV:2026-12-27T15:42:00Z:SNOW:2 E Twin Bridges
 ❄️ Spotter report: 26" of snow
-2 E Pinecrest, Tuolumne Co. CA · Sun 5:14 AM PST
-Dodge Ridge Ski Resort recorded a 24 hour snowfall total of 24 inches, with a storm total snowfall of 26 inches at 8200 feet in elevation.
+2 E Twin Bridges, El Dorado Co. CA · Sun 7:42 AM PST
+26" of new snow reported at Sierra at Tahoe ski resort in the last 24 hours.
 #SierraNevada
 
-2026-12-27 20:57:32,431 [INFO] LSR: 3 significant Sierra reports in 12 h
-2026-12-27 20:57:33,554 [INFO] Gauge MDSC1: no flooding 37.93
-2026-12-27 20:57:33,712 [INFO] Gauge OBBC1: no flooding 2.22
-2026-12-27 20:57:33,826 [INFO] Gauge HPIC1: no flooding 1.49
-2026-12-27 20:57:34,059 [INFO] Gauge POHC1: no flooding 1.83
-2026-12-27 20:57:34,343 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-27 20:57:34,481 [INFO] Gauge UTHC1: no flooding 5.6
-2026-12-27 20:57:34,510 [INFO] Gauge FARC1: no flooding 3.56
-2026-12-27 20:57:34,538 [INFO] Gauge TRRN2: no flooding 4.15
-2026-12-27 20:57:34,570 [INFO] Gauge WOOC1: no flooding 9.63
-2026-12-27 20:57:34,600 [INFO] Gauge CEMC1: no flooding 2.46
-2026-12-27 20:57:34,750 [INFO] Gauge GRDN2: no flooding 9.61
-2026-12-27 20:57:34,986 [INFO] Gauge CLEC1: no flooding 2.09
-2026-12-27 20:57:35,186 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-27 20:57:35,518 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-27 20:57:35,519 [INFO] Done. posted=3 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=37
+2026-12-28 00:53:13,045 [INFO] LSR: 5 significant Sierra reports in 12 h
+2026-12-28 00:53:15,094 [INFO] Gauge MDSC1: no flooding 37.98
+2026-12-28 00:53:15,444 [INFO] Gauge OBBC1: no flooding 2.15
+2026-12-28 00:53:15,676 [INFO] Gauge HPIC1: no flooding 1.58
+2026-12-28 00:53:15,949 [INFO] Gauge POHC1: no flooding 1.82
+2026-12-28 00:53:16,139 [INFO] Gauge TRTC1: no flooding 2.54
+2026-12-28 00:53:16,423 [INFO] Gauge UTHC1: no flooding 5.6
+2026-12-28 00:53:16,663 [INFO] Gauge FARC1: no flooding 3.56
+2026-12-28 00:53:16,880 [INFO] Gauge TRRN2: no flooding 4.14
+2026-12-28 00:53:17,122 [INFO] Gauge WOOC1: no flooding 9.66
+2026-12-28 00:53:17,421 [INFO] Gauge CEMC1: no flooding 2.45
+2026-12-28 00:53:17,553 [INFO] Gauge GRDN2: no flooding 9.63
+2026-12-28 00:53:17,944 [INFO] Gauge CLEC1: no flooding 2.1
+2026-12-28 00:53:18,217 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-28 00:53:18,445 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-28 00:53:18,446 [INFO] Done. posted=2 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=39
