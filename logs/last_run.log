@@ -1,23 +1,44 @@
-2026-12-28 07:56:40,307 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-28 07:56:41,001 [INFO] NWS CA: 72 active alerts
-2026-12-28 07:56:41,148 [INFO] NWS NV: 4 active alerts
-2026-12-28 07:56:41,150 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
-2026-12-28 07:56:41,150 [INFO] NWS: 0 Sierra warning products in 0 hazards
-2026-12-28 07:56:41,553 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-28 07:56:41,742 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-28 07:56:43,265 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-28 07:56:46,002 [INFO] Gauge MDSC1: no flooding 38.01
-2026-12-28 07:56:46,405 [INFO] Gauge OBBC1: no flooding 2.09
-2026-12-28 07:56:46,739 [INFO] Gauge HPIC1: no flooding 1.59
-2026-12-28 07:56:47,046 [INFO] Gauge POHC1: no flooding 1.85
-2026-12-28 07:56:47,314 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-28 07:56:47,660 [INFO] Gauge UTHC1: no flooding 5.58
-2026-12-28 07:56:47,992 [INFO] Gauge FARC1: no flooding 3.66
-2026-12-28 07:56:48,386 [INFO] Gauge TRRN2: no flooding 4.09
-2026-12-28 07:56:48,860 [INFO] Gauge WOOC1: no flooding 9.66
-2026-12-28 07:56:49,206 [INFO] Gauge CEMC1: no flooding 2.38
-2026-12-28 07:56:49,678 [INFO] Gauge GRDN2: no flooding 9.61
-2026-12-28 07:56:49,989 [INFO] Gauge CLEC1: no flooding 2.21
-2026-12-28 07:56:50,373 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-28 07:56:50,493 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-28 07:56:50,495 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=39
+2026-12-28 18:52:39,282 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-28 18:52:39,688 [INFO] NWS CA: 71 active alerts
+2026-12-28 18:52:39,804 [INFO] NWS NV: 7 active alerts
+2026-12-28 18:52:39,805 [INFO]   not Sierra: Winter Storm Warning — Burney Basin; Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft
+2026-12-28 18:52:39,805 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft
+2026-12-28 18:52:39,805 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
+2026-12-28 18:52:39,805 [INFO]   not Sierra: Winter Storm Warning — South Central Siskiyou County; North Central and Southeast Siskiyou County
+2026-12-28 18:52:39,805 [INFO]   not Sierra: Winter Storm Warning — Modoc County
+2026-12-28 18:52:39,805 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
+2026-12-28 18:52:39,805 [INFO] NWS: 8 Sierra warning products in 2 hazards
+2026-12-28 18:52:39,806 [INFO] [standby] would post sierra:KSTO.BZ.W.0001.2026
+🌨️ Blizzard Warning
+Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80 +more
+Until Sat 4 AM PST
+For the Winter Weather Advisory, snow expected. Total snow accumulations up to 12 inches. Winds gusting as…
+https://www.weather.gov/sto/
+#SierraNevada
+
+2026-12-28 18:52:39,814 [INFO] [standby] would post sierra:KSTO.WS.W.0009.2026
+❄️ Winter Storm Warning
+Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft; Lassen Volcanic National Park +more
+Until Sat 4 AM PST
+For the Winter Weather Advisory, snow expected. Total snow accumulations up to 12 inches. Winds…
+https://www.weather.gov/sto/
+#SierraNevada
+
+2026-12-28 18:52:40,310 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-28 18:52:40,535 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-28 18:53:00,603 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-28 18:53:02,468 [INFO] Gauge MDSC1: no flooding 37.97
+2026-12-28 18:53:02,895 [INFO] Gauge OBBC1: no flooding 2.05
+2026-12-28 18:53:02,995 [INFO] Gauge HPIC1: no flooding 1.52
+2026-12-28 18:53:03,227 [INFO] Gauge POHC1: no flooding 1.82
+2026-12-28 18:53:03,479 [INFO] Gauge TRTC1: no flooding 2.54
+2026-12-28 18:53:03,621 [INFO] Gauge UTHC1: no flooding 5.58
+2026-12-28 18:53:03,848 [INFO] Gauge FARC1: no flooding 3.52
+2026-12-28 18:53:04,134 [INFO] Gauge TRRN2: no flooding 4.14
+2026-12-28 18:53:04,495 [INFO] Gauge WOOC1: no flooding 9.65
+2026-12-28 18:53:04,690 [INFO] Gauge CEMC1: no flooding 2.39
+2026-12-28 18:53:04,935 [INFO] Gauge GRDN2: no flooding 9.65
+2026-12-28 18:53:05,376 [INFO] Gauge CLEC1: no flooding 2.03
+2026-12-28 18:53:05,694 [INFO] Gauge EWBC1: obs not current 
+2026-12-28 18:53:06,037 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-28 18:53:06,037 [INFO] Done. posted=2 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=44
