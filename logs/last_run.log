@@ -1,35 +1,23 @@
-2026-12-28 00:53:08,847 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-28 00:53:10,875 [INFO] NWS CA: 67 active alerts
-2026-12-28 00:53:11,052 [INFO] NWS NV: 4 active alerts
-2026-12-28 00:53:11,053 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
-2026-12-28 00:53:11,053 [INFO] NWS: 0 Sierra warning products in 0 hazards
-2026-12-28 00:53:11,453 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-28 00:53:11,591 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-28 00:53:13,044 [INFO] [standby] would post lsr:REV:2026-12-27T15:21:00Z:SNOW:Mt. Rose Ski Base
-❄️ Spotter report: 26" of snow
-Mt. Rose Ski Base, Washoe Co. NV · Sun 7:21 AM PST
-24-26" of new snow reported at Mt. Rose ski resort for the last 24 hours.
-#SierraNevada
-
-2026-12-28 00:53:13,045 [INFO] [standby] would post lsr:REV:2026-12-27T15:42:00Z:SNOW:2 E Twin Bridges
-❄️ Spotter report: 26" of snow
-2 E Twin Bridges, El Dorado Co. CA · Sun 7:42 AM PST
-26" of new snow reported at Sierra at Tahoe ski resort in the last 24 hours.
-#SierraNevada
-
-2026-12-28 00:53:13,045 [INFO] LSR: 5 significant Sierra reports in 12 h
-2026-12-28 00:53:15,094 [INFO] Gauge MDSC1: no flooding 37.98
-2026-12-28 00:53:15,444 [INFO] Gauge OBBC1: no flooding 2.15
-2026-12-28 00:53:15,676 [INFO] Gauge HPIC1: no flooding 1.58
-2026-12-28 00:53:15,949 [INFO] Gauge POHC1: no flooding 1.82
-2026-12-28 00:53:16,139 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-28 00:53:16,423 [INFO] Gauge UTHC1: no flooding 5.6
-2026-12-28 00:53:16,663 [INFO] Gauge FARC1: no flooding 3.56
-2026-12-28 00:53:16,880 [INFO] Gauge TRRN2: no flooding 4.14
-2026-12-28 00:53:17,122 [INFO] Gauge WOOC1: no flooding 9.66
-2026-12-28 00:53:17,421 [INFO] Gauge CEMC1: no flooding 2.45
-2026-12-28 00:53:17,553 [INFO] Gauge GRDN2: no flooding 9.63
-2026-12-28 00:53:17,944 [INFO] Gauge CLEC1: no flooding 2.1
-2026-12-28 00:53:18,217 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-28 00:53:18,445 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-28 00:53:18,446 [INFO] Done. posted=2 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=39
+2026-12-28 07:56:40,307 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-28 07:56:41,001 [INFO] NWS CA: 72 active alerts
+2026-12-28 07:56:41,148 [INFO] NWS NV: 4 active alerts
+2026-12-28 07:56:41,150 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
+2026-12-28 07:56:41,150 [INFO] NWS: 0 Sierra warning products in 0 hazards
+2026-12-28 07:56:41,553 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-28 07:56:41,742 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-28 07:56:43,265 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-28 07:56:46,002 [INFO] Gauge MDSC1: no flooding 38.01
+2026-12-28 07:56:46,405 [INFO] Gauge OBBC1: no flooding 2.09
+2026-12-28 07:56:46,739 [INFO] Gauge HPIC1: no flooding 1.59
+2026-12-28 07:56:47,046 [INFO] Gauge POHC1: no flooding 1.85
+2026-12-28 07:56:47,314 [INFO] Gauge TRTC1: no flooding 2.54
+2026-12-28 07:56:47,660 [INFO] Gauge UTHC1: no flooding 5.58
+2026-12-28 07:56:47,992 [INFO] Gauge FARC1: no flooding 3.66
+2026-12-28 07:56:48,386 [INFO] Gauge TRRN2: no flooding 4.09
+2026-12-28 07:56:48,860 [INFO] Gauge WOOC1: no flooding 9.66
+2026-12-28 07:56:49,206 [INFO] Gauge CEMC1: no flooding 2.38
+2026-12-28 07:56:49,678 [INFO] Gauge GRDN2: no flooding 9.61
+2026-12-28 07:56:49,989 [INFO] Gauge CLEC1: no flooding 2.21
+2026-12-28 07:56:50,373 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-28 07:56:50,493 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-28 07:56:50,495 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=39
