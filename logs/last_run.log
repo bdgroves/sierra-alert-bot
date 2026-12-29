@@ -1,50 +1,42 @@
-2026-12-29 02:18:00,765 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-29 02:18:01,170 [INFO] NWS CA: 80 active alerts
-2026-12-29 02:18:01,401 [INFO] NWS NV: 12 active alerts
-2026-12-29 02:18:01,403 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
-2026-12-29 02:18:01,403 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
-2026-12-29 02:18:01,403 [INFO]   not Sierra: Winter Storm Warning — Modoc County
-2026-12-29 02:18:01,403 [INFO]   not Sierra: Winter Storm Warning — South Central Siskiyou County; North Central and Southeast Siskiyou County
-2026-12-29 02:18:01,403 [INFO]   not Sierra: High Wind Warning — Coastal Mendocino; Southwestern Interior Mendocino
-2026-12-29 02:18:01,403 [INFO]   not Sierra: High Wind Warning — Coastal Del Norte; Interior Del Norte; Northern Coastal Humboldt; Southwestern Humboldt; Northeastern Interior Humboldt;
-2026-12-29 02:18:01,403 [INFO]   not Sierra: Winter Storm Warning — Northeastern Trinity
-2026-12-29 02:18:01,403 [INFO]   not Sierra: Winter Storm Warning — Northeastern Interior Mendocino
-2026-12-29 02:18:01,403 [INFO]   not Sierra: Winter Storm Warning — Southern Trinity
-2026-12-29 02:18:01,403 [INFO]   not Sierra: Winter Storm Warning — Northwestern and Central Trinity
-2026-12-29 02:18:01,404 [INFO]   not Sierra: High Wind Warning — San Francisco; Marin Coastal Range; Sonoma Coastal Range; North Bay Interior Mountains; Coastal North Bay Including Poin
-2026-12-29 02:18:01,404 [INFO]   not Sierra: Winter Storm Warning — Burney Basin; Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft
-2026-12-29 02:18:01,404 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft
-2026-12-29 02:18:01,404 [INFO] NWS: 9 Sierra warning products in 3 hazards
-2026-12-29 02:18:01,405 [INFO] [standby] would post sierra:KHNX.BZ.W.0001.2026
+2026-12-29 09:45:57,817 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-29 09:45:58,416 [INFO] NWS CA: 83 active alerts
+2026-12-29 09:45:58,586 [INFO] NWS NV: 11 active alerts
+2026-12-29 09:45:58,587 [INFO]   not Sierra: High Wind Warning — Coastal Mendocino; Southwestern Interior Mendocino
+2026-12-29 09:45:58,587 [INFO]   not Sierra: High Wind Warning — Coastal Del Norte; Interior Del Norte; Northern Coastal Humboldt; Southwestern Humboldt; Northeastern Interior Humboldt;
+2026-12-29 09:45:58,587 [INFO]   not Sierra: Winter Storm Warning — Northwestern and Central Trinity; Northeastern Trinity
+2026-12-29 09:45:58,587 [INFO]   not Sierra: Winter Storm Warning — Northeastern Interior Mendocino
+2026-12-29 09:45:58,587 [INFO]   not Sierra: Winter Storm Warning — Southern Trinity
+2026-12-29 09:45:58,587 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
+2026-12-29 09:45:58,587 [INFO]   not Sierra: High Wind Warning — Southern Salinas Valley/Arroyo Seco and Lake San Antonio; Santa Lucia Mountains and Los Padres National Forest
+2026-12-29 09:45:58,587 [INFO]   not Sierra: High Wind Warning — San Francisco; Marin Coastal Range; Sonoma Coastal Range; North Bay Interior Mountains; Coastal North Bay Including Poin
+2026-12-29 09:45:58,587 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
+2026-12-29 09:45:58,587 [INFO]   not Sierra: Winter Storm Warning — South Central Siskiyou County; North Central and Southeast Siskiyou County
+2026-12-29 09:45:58,587 [INFO]   not Sierra: Winter Storm Warning — Modoc County
+2026-12-29 09:45:58,587 [INFO]   not Sierra: Winter Storm Warning — Burney Basin; Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft
+2026-12-29 09:45:58,587 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft
+2026-12-29 09:45:58,587 [INFO] NWS: 5 Sierra warning products in 3 hazards
+2026-12-29 09:45:58,588 [INFO] [standby] would post sierra:KVEF.BZ.W.0001.2026
 🌨️ Blizzard Warning
-Kings Canyon NP; Sequoia NP; South End of the Upper Sierra; Yosemite NP outside of the valley
+Eastern Sierra Slopes of Inyo County
 Until Sat 4 AM PST
-Heavy snow and gusty winds expected above 6,000 feet. The worst conditions will be mainly above 8,000 feet…
+Blizzard conditions expected. Total snow accumulations of 18 to 36 inches between 5,000 and 8,000 feet. Snow accumulations of 3 to 6 feet between 8,000 and 9,500…
 #SierraNevada
 
-2026-12-29 02:18:01,405 [INFO] [standby] would post sierra:KSTO.HW.W.0001.2026
-💨 High Wind Warning
-Sierra Nevada of Tehama-Butte-Plumas Counties Between 1000-3000 ft +more
-Until Wed 7 PM PST
-South winds 20 to 30 mph with gusts 50 to 60 mph expected.
-https://www.weather.gov/sto/
-#SierraNevada
-
-2026-12-29 02:18:01,699 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-29 02:18:01,899 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-29 02:18:02,342 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-29 02:18:03,395 [INFO] Gauge MDSC1: no flooding 37.99
-2026-12-29 02:18:03,617 [INFO] Gauge OBBC1: no flooding 2.03
-2026-12-29 02:18:03,881 [INFO] Gauge HPIC1: no flooding 1.6
-2026-12-29 02:18:04,145 [INFO] Gauge POHC1: no flooding 1.83
-2026-12-29 02:18:04,336 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-29 02:18:04,529 [INFO] Gauge UTHC1: no flooding 5.57
-2026-12-29 02:18:04,661 [INFO] Gauge FARC1: no flooding 3.54
-2026-12-29 02:18:04,986 [INFO] Gauge TRRN2: no flooding 4.03
-2026-12-29 02:18:05,315 [INFO] Gauge WOOC1: no flooding 9.68
-2026-12-29 02:18:05,799 [INFO] Gauge CEMC1: no flooding 2.46
-2026-12-29 02:18:06,143 [INFO] Gauge GRDN2: no flooding 9.63
-2026-12-29 02:18:06,440 [INFO] Gauge CLEC1: no flooding 2.17
-2026-12-29 02:18:06,577 [INFO] Gauge EWBC1: no flooding 2.55
-2026-12-29 02:18:06,780 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-29 02:18:06,781 [INFO] Done. posted=2 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=46
+2026-12-29 09:45:59,049 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-29 09:45:59,187 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-29 09:45:59,494 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-29 09:46:00,160 [INFO] Gauge MDSC1: no flooding 38.48
+2026-12-29 09:46:00,322 [INFO] Gauge OBBC1: no flooding 2.17
+2026-12-29 09:46:00,418 [INFO] Gauge HPIC1: no flooding 1.6
+2026-12-29 09:46:00,444 [INFO] Gauge POHC1: no flooding 1.93
+2026-12-29 09:46:00,574 [INFO] Gauge TRTC1: no flooding 2.54
+2026-12-29 09:46:00,600 [INFO] Gauge UTHC1: no flooding 5.57
+2026-12-29 09:46:00,632 [INFO] Gauge FARC1: no flooding 3.57
+2026-12-29 09:46:00,662 [INFO] Gauge TRRN2: no flooding 4.08
+2026-12-29 09:46:00,766 [INFO] Gauge WOOC1: no flooding 9.66
+2026-12-29 09:46:00,893 [INFO] Gauge CEMC1: no flooding 2.47
+2026-12-29 09:46:01,037 [INFO] Gauge GRDN2: no flooding 9.61
+2026-12-29 09:46:01,072 [INFO] Gauge CLEC1: no flooding 2.19
+2026-12-29 09:46:01,220 [INFO] Gauge EWBC1: no flooding 2.55
+2026-12-29 09:46:01,518 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-29 09:46:01,519 [INFO] Done. posted=1 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=45
