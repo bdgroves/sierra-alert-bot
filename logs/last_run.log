@@ -1,40 +1,42 @@
-2026-12-29 22:52:17,585 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-29 22:52:18,075 [INFO] NWS CA: 85 active alerts
-2026-12-29 22:52:18,137 [INFO] NWS NV: 18 active alerts
-2026-12-29 22:52:18,138 [INFO]   not Sierra: Flood Warning — Napa, CA
-2026-12-29 22:52:18,138 [INFO]   not Sierra: Flood Warning — Monterey, CA
-2026-12-29 22:52:18,138 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
-2026-12-29 22:52:18,138 [INFO]   not Sierra: Flood Warning — Mendocino, CA
-2026-12-29 22:52:18,138 [INFO]   not Sierra: Flood Warning — Mendocino, CA
-2026-12-29 22:52:18,138 [INFO]   not Sierra: High Wind Warning — Coastal Mendocino; Southwestern Interior Mendocino
-2026-12-29 22:52:18,138 [INFO]   not Sierra: High Wind Warning — Coastal Del Norte; Interior Del Norte; Northern Coastal Humboldt; Southwestern Humboldt; Northeastern Interior Humboldt;
-2026-12-29 22:52:18,138 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burn
-2026-12-29 22:52:18,138 [INFO]   not Sierra: Winter Storm Warning — Surprise Valley California; Northern Washoe County
-2026-12-29 22:52:18,138 [INFO]   not Sierra: Winter Storm Warning — Modoc County
-2026-12-29 22:52:18,138 [INFO]   not Sierra: Winter Storm Warning — South Central Siskiyou County; North Central and Southeast Siskiyou County
-2026-12-29 22:52:18,138 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
-2026-12-29 22:52:18,139 [INFO]   not Sierra: High Wind Warning — San Francisco; Marin Coastal Range; Sonoma Coastal Range; North Bay Interior Mountains; Coastal North Bay Including Poin
-2026-12-29 22:52:18,139 [INFO]   not Sierra: Winter Storm Warning — Northwestern and Central Trinity; Northeastern Trinity
-2026-12-29 22:52:18,139 [INFO]   not Sierra: Winter Storm Warning — Northeastern Interior Mendocino
-2026-12-29 22:52:18,139 [INFO]   not Sierra: Winter Storm Warning — Southern Trinity
-2026-12-29 22:52:18,139 [INFO]   not Sierra: Avalanche Warning — South Central Siskiyou County
-2026-12-29 22:52:18,139 [INFO]   not Sierra: Winter Storm Warning — Ruby Mountains and East Humboldt Range
-2026-12-29 22:52:18,139 [INFO] NWS: 1 Sierra warning products in 1 hazards
-2026-12-29 22:52:19,036 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-29 22:52:19,239 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-29 22:52:49,346 [ERROR] LSR fetch failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /geojson/lsr.php?sts=2026-12-29T10%3A52%3A19Z&ets=2026-12-29T22%3A52%3A19Z (Caused by NewConnectionError("HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-2026-12-29 22:52:51,382 [INFO] Gauge MDSC1: no flooding 38.46
-2026-12-29 22:52:51,663 [INFO] Gauge OBBC1: no flooding 2.24
-2026-12-29 22:52:51,947 [INFO] Gauge HPIC1: no flooding 1.6
-2026-12-29 22:52:52,377 [INFO] Gauge POHC1: no flooding 1.9
-2026-12-29 22:52:52,654 [INFO] Gauge TRTC1: no flooding 2.54
-2026-12-29 22:52:52,958 [INFO] Gauge UTHC1: no flooding 5.58
-2026-12-29 22:52:53,218 [INFO] Gauge FARC1: no flooding 3.55
-2026-12-29 22:52:53,527 [INFO] Gauge TRRN2: no flooding 4.01
-2026-12-29 22:52:53,820 [INFO] Gauge WOOC1: no flooding 9.65
-2026-12-29 22:52:54,151 [INFO] Gauge CEMC1: no flooding 2.37
-2026-12-29 22:52:54,582 [INFO] Gauge GRDN2: no flooding 9.62
-2026-12-29 22:52:54,759 [INFO] Gauge CLEC1: no flooding 2.18
-2026-12-29 22:52:55,132 [INFO] Gauge EWBC1: no flooding 2.55
-2026-12-29 22:52:55,614 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-29 22:52:55,615 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=45
+2026-12-30 03:25:59,529 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-30 03:26:00,079 [INFO] NWS CA: 91 active alerts
+2026-12-30 03:26:00,280 [INFO] NWS NV: 18 active alerts
+2026-12-30 03:26:00,281 [INFO]   not Sierra: Flash Flood Warning — Marin, CA
+2026-12-30 03:26:00,281 [INFO]   not Sierra: High Wind Warning — Central Siskiyou County
+2026-12-30 03:26:00,281 [INFO]   not Sierra: High Wind Warning — Santa Clara Valley Including San Jose
+2026-12-30 03:26:00,281 [INFO]   not Sierra: High Wind Warning — San Francisco; Marin Coastal Range; Sonoma Coastal Range; North Bay Interior Mountains; Coastal North Bay Including Poin
+2026-12-30 03:26:00,281 [INFO]   not Sierra: Flood Warning — Sonoma, CA
+2026-12-30 03:26:00,281 [INFO]   not Sierra: Winter Storm Warning — Northeastern Interior Mendocino
+2026-12-30 03:26:00,281 [INFO]   not Sierra: Winter Storm Warning — Northwestern and Central Trinity; Northeastern Trinity
+2026-12-30 03:26:00,281 [INFO]   not Sierra: Winter Storm Warning — Southern Trinity
+2026-12-30 03:26:00,281 [INFO]   not Sierra: Flood Warning — Santa Clara, CA
+2026-12-30 03:26:00,281 [INFO]   not Sierra: Flood Warning — Napa, CA
+2026-12-30 03:26:00,281 [INFO]   not Sierra: Flood Warning — Monterey, CA
+2026-12-30 03:26:00,281 [INFO]   not Sierra: Flood Warning — Mendocino, CA
+2026-12-30 03:26:00,281 [INFO]   not Sierra: Flood Warning — Mendocino, CA
+2026-12-30 03:26:00,282 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burn
+2026-12-30 03:26:00,282 [INFO]   not Sierra: Winter Storm Warning — Surprise Valley California; Northern Washoe County
+2026-12-30 03:26:00,282 [INFO]   not Sierra: Winter Storm Warning — South Central Siskiyou County; North Central and Southeast Siskiyou County
+2026-12-30 03:26:00,282 [INFO]   not Sierra: Winter Storm Warning — Modoc County
+2026-12-30 03:26:00,282 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
+2026-12-30 03:26:00,282 [INFO]   not Sierra: Avalanche Warning — South Central Siskiyou County
+2026-12-30 03:26:00,282 [INFO]   not Sierra: Winter Storm Warning — Ruby Mountains and East Humboldt Range
+2026-12-30 03:26:00,282 [INFO] NWS: 1 Sierra warning products in 1 hazards
+2026-12-30 03:26:00,806 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-30 03:26:01,068 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-30 03:26:01,345 [INFO] LSR: 0 significant Sierra reports in 12 h
+2026-12-30 03:26:03,447 [INFO] Gauge MDSC1: no flooding 38.45
+2026-12-30 03:26:03,807 [INFO] Gauge OBBC1: no flooding 2.17
+2026-12-30 03:26:04,004 [INFO] Gauge HPIC1: no flooding 1.61
+2026-12-30 03:26:04,212 [INFO] Gauge POHC1: no flooding 1.92
+2026-12-30 03:26:04,696 [INFO] Gauge TRTC1: no flooding 2.54
+2026-12-30 03:26:04,969 [INFO] Gauge UTHC1: no flooding 5.57
+2026-12-30 03:26:05,203 [INFO] Gauge FARC1: no flooding 3.55
+2026-12-30 03:26:05,422 [INFO] Gauge TRRN2: no flooding 3.95
+2026-12-30 03:26:05,646 [INFO] Gauge WOOC1: no flooding 9.65
+2026-12-30 03:26:05,995 [INFO] Gauge CEMC1: no flooding 2.48
+2026-12-30 03:26:06,479 [INFO] Gauge GRDN2: no flooding 9.62
+2026-12-30 03:26:06,730 [INFO] Gauge CLEC1: no flooding 2.21
+2026-12-30 03:26:07,124 [INFO] Gauge EWBC1: no flooding 2.55
+2026-12-30 03:26:07,527 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-30 03:26:07,528 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=45
