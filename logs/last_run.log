@@ -1,56 +1,68 @@
-2026-12-31 14:18:37,892 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-31 14:18:38,557 [INFO] NWS CA: 117 active alerts
-2026-12-31 14:18:38,960 [INFO] NWS NV: 24 active alerts
-2026-12-31 14:18:38,961 [INFO]   not Sierra: Flood Warning — Sonoma, CA
-2026-12-31 14:18:38,961 [INFO]   not Sierra: Flash Flood Warning — Ventura, CA
-2026-12-31 14:18:38,961 [INFO]   not Sierra: Flash Flood Warning — Monterey, CA
-2026-12-31 14:18:38,961 [INFO]   not Sierra: Flash Flood Warning — Monterey, CA
-2026-12-31 14:18:38,961 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
-2026-12-31 14:18:38,962 [INFO]   not Sierra: Winter Storm Warning — Modoc County
-2026-12-31 14:18:38,962 [INFO]   not Sierra: Winter Storm Warning — South Central Siskiyou County; North Central and Southeast Siskiyou County
-2026-12-31 14:18:38,962 [INFO]   not Sierra: Flood Warning — Sacramento, CA; San Joaquin, CA
-2026-12-31 14:18:38,962 [INFO]   not Sierra: Flash Flood Warning — Ventura, CA
-2026-12-31 14:18:38,962 [INFO]   not Sierra: High Wind Warning — Antelope Valley
-2026-12-31 14:18:38,962 [INFO]   not Sierra: High Wind Warning — Santa Susana Mountains; Interstate 5 Corridor; Western San Gabriel Mountains and Highway 14 Corridor; Western Antelope V
-2026-12-31 14:18:38,962 [INFO]   not Sierra: High Wind Warning — Northern Ventura County Mountains; Eastern San Gabriel Mountains
-2026-12-31 14:18:38,962 [INFO]   not Sierra: High Wind Warning — Apple and Lucerne Valleys
-2026-12-31 14:18:38,962 [INFO]   not Sierra: Winter Storm Warning — San Bernardino County Mountains; Riverside County Mountains
-2026-12-31 14:18:38,963 [INFO]   not Sierra: Winter Storm Warning — Southern Trinity
-2026-12-31 14:18:38,963 [INFO]   not Sierra: Winter Storm Warning — Northwestern and Central Trinity; Northeastern Trinity
-2026-12-31 14:18:38,963 [INFO]   not Sierra: Winter Storm Warning — Northeastern Interior Mendocino
-2026-12-31 14:18:38,963 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burn
-2026-12-31 14:18:38,963 [INFO]   not Sierra: Winter Storm Warning — Surprise Valley California; Northern Washoe County
-2026-12-31 14:18:38,963 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Eastern San Gabriel Mountains
-2026-12-31 14:18:38,963 [INFO]   not Sierra: Winter Storm Warning — White Pine County; Northwestern Nye County; Northeastern Nye County
-2026-12-31 14:18:38,963 [INFO]   not Sierra: Winter Storm Warning — Ruby Mountains and East Humboldt Range
-2026-12-31 14:18:38,964 [INFO]   not Sierra: Winter Storm Warning — Northern Elko County; Southwest Elko County; South Central Elko County
-2026-12-31 14:18:38,964 [INFO]   not Sierra: Winter Storm Warning — Southern Lander County and Southern Eureka County
-2026-12-31 14:18:38,964 [INFO]   not Sierra: Winter Storm Warning — Sheep Range; Spring Mountains-Red Rock Canyon
-2026-12-31 14:18:38,964 [INFO]   not Sierra: Winter Storm Warning — Esmeralda and Central Nye County
-2026-12-31 14:18:38,964 [INFO] NWS: 4 Sierra warning products in 1 hazards
-2026-12-31 14:18:38,965 [INFO] [standby] would post sierra:AvalancheWarning.20261231
-🏔️ Avalanche Warning
-Mono; Eastern Sierra Slopes of Inyo County
-Until Fri 7 AM PST
-Avalanche danger remains HIGH for the warning area today. Very dangerous avalanche conditions exist across the region.
-https://alerts.weather.gov/
+2026-12-31 21:00:00,469 [INFO] === Sierra Nevada Alert Bot ===
+2026-12-31 21:00:02,015 [INFO] NWS CA: 99 active alerts
+2026-12-31 21:00:03,144 [INFO] NWS NV: 20 active alerts
+2026-12-31 21:00:03,145 [INFO]   not Sierra: Flood Warning — Sonoma, CA
+2026-12-31 21:00:03,145 [INFO]   not Sierra: High Wind Warning — Parker Valley; Kofa; Yuma; Central La Paz; Southeast Yuma County; Gila River Valley; Palo Verde Valley; Chuckwalla Valle
+2026-12-31 21:00:03,145 [INFO]   not Sierra: Flood Warning — Sacramento, CA; San Joaquin, CA
+2026-12-31 21:00:03,145 [INFO]   not Sierra: Flash Flood Warning — Monterey, CA
+2026-12-31 21:00:03,145 [INFO]   not Sierra: Flash Flood Warning — Monterey, CA
+2026-12-31 21:00:03,145 [INFO]   not Sierra: High Wind Warning — Northern Ventura County Mountains; Eastern San Gabriel Mountains
+2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — San Bernardino County Mountains; Riverside County Mountains
+2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burn
+2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — Surprise Valley California; Northern Washoe County
+2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Eastern San Gabriel Mountains
+2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — White Pine County; Northwestern Nye County; Northeastern Nye County
+2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — Ruby Mountains and East Humboldt Range
+2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — Northern Elko County; Southwest Elko County; South Central Elko County
+2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — Southern Lander County and Southern Eureka County
+2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — Esmeralda and Central Nye County
+2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — Sheep Range; Spring Mountains-Red Rock Canyon
+2026-12-31 21:00:03,145 [INFO] NWS: 7 Sierra warning products in 1 hazards
+2026-12-31 21:00:04,009 [INFO] CAL FIRE: 0 active Sierra incidents
+2026-12-31 21:00:04,259 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2026-12-31 21:00:24,464 [INFO] [standby] would post lsr:REV:2026-12-31T14:58:00Z:SNOW:Mt. Rose Ski Base
+❄️ Spotter report: 27" of snow
+Mt. Rose Ski Base, Washoe Co. NV · Thu 6:58 AM PST
+Mt Rose ski resort measured 27 to 30 inches in the past 24 hours. Elevation: 8543 feet
 #SierraNevada
 
-2026-12-31 14:18:39,838 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-31 14:18:40,126 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-31 14:18:59,908 [INFO] LSR: 0 significant Sierra reports in 12 h
-2026-12-31 14:19:01,987 [INFO] Gauge MDSC1: no flooding 44.14
-2026-12-31 14:19:02,246 [INFO] Gauge OBBC1: no flooding 3.84
-2026-12-31 14:19:02,531 [INFO] Gauge HPIC1: no flooding 2.23
-2026-12-31 14:19:03,731 [INFO] Gauge POHC1: no flooding 2.95
-2026-12-31 14:19:03,954 [INFO] Gauge TRTC1: no flooding 2.55
-2026-12-31 14:19:04,256 [INFO] Gauge UTHC1: no flooding 5.83
-2026-12-31 14:19:04,436 [INFO] Gauge FARC1: no flooding 3.54
-2026-12-31 14:19:04,677 [INFO] Gauge TRRN2: no flooding 4.21
-2026-12-31 14:19:04,940 [INFO] Gauge WOOC1: no flooding 9.61
-2026-12-31 14:19:05,199 [INFO] Gauge CEMC1: no flooding 2.9
-2026-12-31 14:19:05,460 [INFO] Gauge GRDN2: no flooding 9.82
-2026-12-31 14:19:05,640 [INFO] Gauge CLEC1: no flooding 2.24
-2026-12-31 14:19:05,864 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-31 14:19:06,300 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-31 14:19:06,301 [INFO] Done. posted=1 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=52
+2026-12-31 21:00:24,464 [INFO] [standby] would post lsr:HNX:2026-12-31T19:53:00Z:DEBRIS FLOW:2 SW Shaver Lake
+🌊 Spotter report: Debris Flow
+2 SW Shaver Lake, Fresno Co. CA · Thu 11:53 AM PST
+California Highway Patrol reports rockslide with boulder in roadway along CA State Route 168 at Woodland Road.
+#SierraNevada
+
+2026-12-31 21:00:24,465 [INFO] [standby] would post lsr:HNX:2026-12-31T19:00:00Z:SNOW:1 W Tuolumne Meadows
+❄️ Spotter report: 50" of snow
+1 W Tuolumne Meadows, Tuolumne Co. CA · Thu 11 AM PST
+Tuolumne Meadows Yosemite National Park Rangers measured 50 inches of snow over the past 48 hours. 38 inches over the past 24 hours. Elevati
+#SierraNevada
+
+2026-12-31 21:00:24,465 [INFO] [standby] would post lsr:STO:2026-12-31T14:00:00Z:SNOW:2 E Soda Springs
+❄️ Spotter report: 30" of snow
+2 E Soda Springs, Nevada Co. CA · Thu 6 AM PST
+Boreal measured 30 inches of snow in a 24 hour period.
+#SierraNevada
+
+2026-12-31 21:00:24,466 [INFO] [standby] would post lsr:REV:2026-12-31T15:00:00Z:SNOW:Diamond Peak Ski Base
+❄️ Spotter report: 30" of snow
+Diamond Peak Ski Base, Washoe Co. NV · Thu 7 AM PST
+Elevation: 7267 feet
+#SierraNevada
+
+2026-12-31 21:00:24,466 [INFO] LSR: 5 significant Sierra reports in 12 h
+2026-12-31 21:00:26,148 [INFO] Gauge MDSC1: no flooding 45.75
+2026-12-31 21:00:26,583 [INFO] Gauge OBBC1: no flooding 4.32
+2026-12-31 21:00:26,780 [INFO] Gauge HPIC1: no flooding 2.2
+2026-12-31 21:00:26,911 [INFO] Gauge POHC1: no flooding 2.89
+2026-12-31 21:00:27,220 [INFO] Gauge TRTC1: no flooding 2.56
+2026-12-31 21:00:27,414 [INFO] Gauge UTHC1: no flooding 5.99
+2026-12-31 21:00:27,543 [INFO] Gauge FARC1: no flooding 3.49
+2026-12-31 21:00:27,742 [INFO] Gauge TRRN2: no flooding 4.21
+2026-12-31 21:00:27,946 [INFO] Gauge WOOC1: no flooding 9.62
+2026-12-31 21:00:28,616 [INFO] Gauge CEMC1: no flooding 2.97
+2026-12-31 21:00:28,772 [INFO] Gauge GRDN2: no flooding 9.82
+2026-12-31 21:00:30,426 [INFO] Gauge CLEC1: no flooding 2.24
+2026-12-31 21:00:30,870 [INFO] Gauge EWBC1: no flooding 2.46
+2026-12-31 21:00:31,241 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2026-12-31 21:00:31,242 [INFO] Done. posted=5 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=57
