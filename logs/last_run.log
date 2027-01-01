@@ -1,44 +1,90 @@
-2027-01-01 09:38:01,159 [INFO] === Sierra Nevada Alert Bot ===
-2027-01-01 09:38:01,643 [INFO] NWS CA: 94 active alerts
-2027-01-01 09:38:01,824 [INFO] NWS NV: 22 active alerts
-2027-01-01 09:38:01,825 [INFO]   not Sierra: Flood Warning — San Bernardino, CA
-2027-01-01 09:38:01,825 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burn
-2027-01-01 09:38:01,825 [INFO]   not Sierra: Winter Storm Warning — Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft
-2027-01-01 09:38:01,825 [INFO]   not Sierra: High Wind Warning — Parker Valley; Kofa; Yuma; Central La Paz; Southeast Yuma County; Gila River Valley; Palo Verde Valley; Chuckwalla Valle
-2027-01-01 09:38:01,825 [INFO]   not Sierra: Winter Storm Warning — San Bernardino County Mountains; Riverside County Mountains
-2027-01-01 09:38:01,825 [INFO]   not Sierra: High Wind Warning — Santa Barbara County Southwestern Coast; Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa B
-2027-01-01 09:38:01,825 [INFO]   not Sierra: High Wind Warning — Northern Ventura County Mountains; Eastern San Gabriel Mountains
-2027-01-01 09:38:01,825 [INFO]   not Sierra: Flood Warning — San Bernardino, CA
-2027-01-01 09:38:01,826 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Eastern San Gabriel Mountains
-2027-01-01 09:38:01,826 [INFO]   not Sierra: Winter Storm Warning — Southern Lander County and Southern Eureka County
-2027-01-01 09:38:01,826 [INFO]   not Sierra: Winter Storm Warning — Northern Elko County; Southwest Elko County; South Central Elko County
-2027-01-01 09:38:01,826 [INFO]   not Sierra: Winter Storm Warning — Ruby Mountains and East Humboldt Range
-2027-01-01 09:38:01,826 [INFO]   not Sierra: Winter Storm Warning — White Pine County; Northwestern Nye County; Northeastern Nye County
-2027-01-01 09:38:01,826 [INFO]   not Sierra: Winter Storm Warning — Esmeralda and Central Nye County
-2027-01-01 09:38:01,826 [INFO]   not Sierra: Winter Storm Warning — Sheep Range; Spring Mountains-Red Rock Canyon
-2027-01-01 09:38:01,826 [INFO] NWS: 10 Sierra warning products in 2 hazards
-2027-01-01 09:38:01,826 [INFO] [standby] would post sierra:KREV.WS.W.0008.2027
-❄️ Winter Storm Warning
-Greater Lake Tahoe Area; Mono
-Until Sat 4 AM PST
-Heavy snow. Additional snow accumulations between 2 to 6 inches below 7000 feet and 6 to 10 inches above 7000 feet. Wind gusts up to 35 mph along Sierra crest ridges.
+2027-01-01 17:46:17,608 [INFO] === Sierra Nevada Alert Bot ===
+2027-01-01 17:46:18,115 [INFO] NWS CA: 110 active alerts
+2027-01-01 17:46:18,310 [INFO] NWS NV: 18 active alerts
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Flash Flood Warning — Los Angeles, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Tornado Warning — Orange, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Severe Thunderstorm Warning — Orange, CA; Riverside, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Flash Flood Warning — Inyo, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Flash Flood Warning — Orange, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Flash Flood Warning — Riverside, CA; San Bernardino, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Severe Thunderstorm Warning — Orange, CA; Riverside, CA; San Bernardino, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Severe Thunderstorm Warning — Orange, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Flash Flood Warning — Kern, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Flash Flood Warning — Ventura, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Flash Flood Warning — San Bernardino, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Flash Flood Warning — Fresno, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Flash Flood Warning — Los Angeles, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Flash Flood Warning — Orange, CA; Riverside, CA; San Bernardino, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Flash Flood Warning — San Bernardino, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Flash Flood Warning — Los Angeles, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Flash Flood Warning — Orange, CA; San Bernardino, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Flash Flood Warning — Los Angeles, CA
+2027-01-01 17:46:18,311 [INFO]   not Sierra: Flash Flood Warning — Los Angeles, CA
+2027-01-01 17:46:18,312 [INFO]   not Sierra: High Wind Warning — Northern Ventura County Mountains; Eastern San Gabriel Mountains
+2027-01-01 17:46:18,312 [INFO]   not Sierra: High Wind Warning — Santa Barbara County Southwestern Coast; Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa B
+2027-01-01 17:46:18,312 [INFO]   not Sierra: Winter Storm Warning — San Bernardino County Mountains; Riverside County Mountains
+2027-01-01 17:46:18,312 [INFO]   not Sierra: Flood Warning — San Bernardino, CA
+2027-01-01 17:46:18,312 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burn
+2027-01-01 17:46:18,312 [INFO]   not Sierra: Winter Storm Warning — Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft
+2027-01-01 17:46:18,312 [INFO]   not Sierra: High Wind Warning — Parker Valley; Kofa; Yuma; Central La Paz; Southeast Yuma County; Gila River Valley; Palo Verde Valley; Chuckwalla Valle
+2027-01-01 17:46:18,312 [INFO]   not Sierra: Flood Warning — San Bernardino, CA
+2027-01-01 17:46:18,312 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Eastern San Gabriel Mountains
+2027-01-01 17:46:18,312 [INFO]   not Sierra: Winter Storm Warning — Sheep Range; Spring Mountains-Red Rock Canyon
+2027-01-01 17:46:18,312 [INFO]   not Sierra: Winter Storm Warning — Esmeralda and Central Nye County
+2027-01-01 17:46:18,312 [INFO]   not Sierra: Winter Storm Warning — Ruby Mountains and East Humboldt Range
+2027-01-01 17:46:18,312 [INFO]   not Sierra: Winter Storm Warning — Northern Elko County; Southwest Elko County; South Central Elko County
+2027-01-01 17:46:18,312 [INFO]   not Sierra: Winter Storm Warning — White Pine County; Northwestern Nye County; Northeastern Nye County
+2027-01-01 17:46:18,312 [INFO]   not Sierra: Winter Storm Warning — Southern Lander County and Southern Eureka County
+2027-01-01 17:46:18,312 [INFO] NWS: 7 Sierra warning products in 3 hazards
+2027-01-01 17:46:18,313 [INFO] [standby] would post sierra:KHNX.FF.W.0001.2027
+🌊 Flash Flood Warning
+Mariposa, CA
+Until Fri 11:15 AM PST
+https://www.weather.gov/hnx/
 #SierraNevada
 
-2027-01-01 09:38:02,489 [INFO] CAL FIRE: 0 active Sierra incidents
-2027-01-01 09:38:02,731 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2027-01-01 09:38:03,137 [INFO] LSR: 0 significant Sierra reports in 12 h
-2027-01-01 09:38:05,290 [INFO] Gauge MDSC1: no flooding 46.16
-2027-01-01 09:38:05,705 [INFO] Gauge OBBC1: no flooding 4.27
-2027-01-01 09:38:06,003 [INFO] Gauge HPIC1: no flooding 2.05
-2027-01-01 09:38:06,396 [INFO] Gauge POHC1: no flooding 2.68
-2027-01-01 09:38:06,645 [INFO] Gauge TRTC1: no flooding 2.56
-2027-01-01 09:38:07,009 [INFO] Gauge UTHC1: no flooding 5.94
-2027-01-01 09:38:07,412 [INFO] Gauge FARC1: no flooding 3.4
-2027-01-01 09:38:07,823 [INFO] Gauge TRRN2: no flooding 3.99
-2027-01-01 09:38:08,255 [INFO] Gauge WOOC1: no flooding 9.62
-2027-01-01 09:38:08,583 [INFO] Gauge CEMC1: no flooding 2.85
-2027-01-01 09:38:08,909 [INFO] Gauge GRDN2: no flooding 9.73
-2027-01-01 09:38:09,233 [INFO] Gauge CLEC1: no flooding 2.14
-2027-01-01 09:38:09,480 [INFO] Gauge EWBC1: no flooding 2.46
-2027-01-01 09:38:09,847 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2027-01-01 09:38:09,849 [INFO] Done. posted=1 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=55
+2027-01-01 17:46:18,313 [INFO] [standby] would post sierra:AvalancheWarning.20270101
+🏔️ Avalanche Warning
+Mono; Eastern Sierra Slopes of Inyo County
+Until Sat 7 AM PST
+Avalanche danger remains HIGH in the warning area today. Very dangerous avalanche conditions exist across the region.
+https://alerts.weather.gov/
+#SierraNevada
+
+2027-01-01 17:46:18,314 [INFO] [standby] would post sierra:KHNX.WS.W.0001.2027
+❄️ Winter Storm Warning
+Yosemite NP outside of the valley; Kings Canyon NP; Sequoia NP; South End of the Upper Sierra
+Until Sat 4 AM PST
+Heavy snow. Additional snow accumulations up to 28 inches above 6,000 feet. Winds gusting as high as…
+#SierraNevada
+
+2027-01-01 17:46:18,856 [INFO] CAL FIRE: 0 active Sierra incidents
+2027-01-01 17:46:19,091 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2027-01-01 17:46:19,706 [INFO] [standby] would post lsr:REV:2027-01-01T15:00:00Z:SNOW:June Mountain Ski Base
+❄️ Spotter report: 30" of snow
+June Mountain Ski Base, Mono Co. CA · Fri 7 AM PST
+Elevation: 8111 feet
+#SierraNevada
+
+2027-01-01 17:46:19,707 [INFO] [standby] would post lsr:REV:2027-01-01T15:00:00Z:SNOW:4 NW Truckee
+❄️ Spotter report: 30" of snow
+4 NW Truckee, Nevada Co. CA · Fri 7 AM PST
+Elevation: 6713 feet
+#SierraNevada
+
+2027-01-01 17:46:19,707 [INFO] LSR: 2 significant Sierra reports in 12 h
+2027-01-01 17:46:21,650 [INFO] Gauge MDSC1: no flooding 44.91
+2027-01-01 17:46:22,062 [INFO] Gauge OBBC1: no flooding 4.05
+2027-01-01 17:46:22,457 [INFO] Gauge HPIC1: no flooding 2.08
+2027-01-01 17:46:22,785 [INFO] Gauge POHC1: no flooding 2.71
+2027-01-01 17:46:23,033 [INFO] Gauge TRTC1: no flooding 2.55
+2027-01-01 17:46:23,357 [INFO] Gauge UTHC1: no flooding 5.88
+2027-01-01 17:46:23,684 [INFO] Gauge FARC1: no flooding 3.5
+2027-01-01 17:46:24,008 [INFO] Gauge TRRN2: no flooding 3.89
+2027-01-01 17:46:24,437 [INFO] Gauge WOOC1: no flooding 9.66
+2027-01-01 17:46:24,802 [INFO] Gauge CEMC1: no flooding 2.88
+2027-01-01 17:46:25,131 [INFO] Gauge GRDN2: no flooding 9.73
+2027-01-01 17:46:25,547 [INFO] Gauge CLEC1: no flooding 2.18
+2027-01-01 17:46:25,794 [INFO] Gauge EWBC1: no flooding 2.46
+2027-01-01 17:46:26,165 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2027-01-01 17:46:26,166 [INFO] Done. posted=5 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=59
