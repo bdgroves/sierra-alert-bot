@@ -1,68 +1,38 @@
-2026-12-31 21:00:00,469 [INFO] === Sierra Nevada Alert Bot ===
-2026-12-31 21:00:02,015 [INFO] NWS CA: 99 active alerts
-2026-12-31 21:00:03,144 [INFO] NWS NV: 20 active alerts
-2026-12-31 21:00:03,145 [INFO]   not Sierra: Flood Warning — Sonoma, CA
-2026-12-31 21:00:03,145 [INFO]   not Sierra: High Wind Warning — Parker Valley; Kofa; Yuma; Central La Paz; Southeast Yuma County; Gila River Valley; Palo Verde Valley; Chuckwalla Valle
-2026-12-31 21:00:03,145 [INFO]   not Sierra: Flood Warning — Sacramento, CA; San Joaquin, CA
-2026-12-31 21:00:03,145 [INFO]   not Sierra: Flash Flood Warning — Monterey, CA
-2026-12-31 21:00:03,145 [INFO]   not Sierra: Flash Flood Warning — Monterey, CA
-2026-12-31 21:00:03,145 [INFO]   not Sierra: High Wind Warning — Northern Ventura County Mountains; Eastern San Gabriel Mountains
-2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — San Bernardino County Mountains; Riverside County Mountains
-2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burn
-2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — Surprise Valley California; Northern Washoe County
-2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Eastern San Gabriel Mountains
-2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — White Pine County; Northwestern Nye County; Northeastern Nye County
-2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — Ruby Mountains and East Humboldt Range
-2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — Northern Elko County; Southwest Elko County; South Central Elko County
-2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — Southern Lander County and Southern Eureka County
-2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — Esmeralda and Central Nye County
-2026-12-31 21:00:03,145 [INFO]   not Sierra: Winter Storm Warning — Sheep Range; Spring Mountains-Red Rock Canyon
-2026-12-31 21:00:03,145 [INFO] NWS: 7 Sierra warning products in 1 hazards
-2026-12-31 21:00:04,009 [INFO] CAL FIRE: 0 active Sierra incidents
-2026-12-31 21:00:04,259 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2026-12-31 21:00:24,464 [INFO] [standby] would post lsr:REV:2026-12-31T14:58:00Z:SNOW:Mt. Rose Ski Base
-❄️ Spotter report: 27" of snow
-Mt. Rose Ski Base, Washoe Co. NV · Thu 6:58 AM PST
-Mt Rose ski resort measured 27 to 30 inches in the past 24 hours. Elevation: 8543 feet
-#SierraNevada
-
-2026-12-31 21:00:24,464 [INFO] [standby] would post lsr:HNX:2026-12-31T19:53:00Z:DEBRIS FLOW:2 SW Shaver Lake
-🌊 Spotter report: Debris Flow
-2 SW Shaver Lake, Fresno Co. CA · Thu 11:53 AM PST
-California Highway Patrol reports rockslide with boulder in roadway along CA State Route 168 at Woodland Road.
-#SierraNevada
-
-2026-12-31 21:00:24,465 [INFO] [standby] would post lsr:HNX:2026-12-31T19:00:00Z:SNOW:1 W Tuolumne Meadows
-❄️ Spotter report: 50" of snow
-1 W Tuolumne Meadows, Tuolumne Co. CA · Thu 11 AM PST
-Tuolumne Meadows Yosemite National Park Rangers measured 50 inches of snow over the past 48 hours. 38 inches over the past 24 hours. Elevati
-#SierraNevada
-
-2026-12-31 21:00:24,465 [INFO] [standby] would post lsr:STO:2026-12-31T14:00:00Z:SNOW:2 E Soda Springs
-❄️ Spotter report: 30" of snow
-2 E Soda Springs, Nevada Co. CA · Thu 6 AM PST
-Boreal measured 30 inches of snow in a 24 hour period.
-#SierraNevada
-
-2026-12-31 21:00:24,466 [INFO] [standby] would post lsr:REV:2026-12-31T15:00:00Z:SNOW:Diamond Peak Ski Base
-❄️ Spotter report: 30" of snow
-Diamond Peak Ski Base, Washoe Co. NV · Thu 7 AM PST
-Elevation: 7267 feet
-#SierraNevada
-
-2026-12-31 21:00:24,466 [INFO] LSR: 5 significant Sierra reports in 12 h
-2026-12-31 21:00:26,148 [INFO] Gauge MDSC1: no flooding 45.75
-2026-12-31 21:00:26,583 [INFO] Gauge OBBC1: no flooding 4.32
-2026-12-31 21:00:26,780 [INFO] Gauge HPIC1: no flooding 2.2
-2026-12-31 21:00:26,911 [INFO] Gauge POHC1: no flooding 2.89
-2026-12-31 21:00:27,220 [INFO] Gauge TRTC1: no flooding 2.56
-2026-12-31 21:00:27,414 [INFO] Gauge UTHC1: no flooding 5.99
-2026-12-31 21:00:27,543 [INFO] Gauge FARC1: no flooding 3.49
-2026-12-31 21:00:27,742 [INFO] Gauge TRRN2: no flooding 4.21
-2026-12-31 21:00:27,946 [INFO] Gauge WOOC1: no flooding 9.62
-2026-12-31 21:00:28,616 [INFO] Gauge CEMC1: no flooding 2.97
-2026-12-31 21:00:28,772 [INFO] Gauge GRDN2: no flooding 9.82
-2026-12-31 21:00:30,426 [INFO] Gauge CLEC1: no flooding 2.24
-2026-12-31 21:00:30,870 [INFO] Gauge EWBC1: no flooding 2.46
-2026-12-31 21:00:31,241 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2026-12-31 21:00:31,242 [INFO] Done. posted=5 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=57
+2027-01-01 01:51:27,687 [INFO] === Sierra Nevada Alert Bot ===
+2027-01-01 01:51:28,076 [INFO] NWS CA: 93 active alerts
+2027-01-01 01:51:28,280 [INFO] NWS NV: 22 active alerts
+2027-01-01 01:51:28,281 [INFO]   not Sierra: Flood Warning — San Bernardino, CA
+2027-01-01 01:51:28,282 [INFO]   not Sierra: Flood Warning — San Bernardino, CA
+2027-01-01 01:51:28,282 [INFO]   not Sierra: High Wind Warning — Northern Ventura County Mountains; Eastern San Gabriel Mountains
+2027-01-01 01:51:28,282 [INFO]   not Sierra: High Wind Warning — Santa Barbara County Southwestern Coast; Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa B
+2027-01-01 01:51:28,282 [INFO]   not Sierra: Winter Storm Warning — Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burn
+2027-01-01 01:51:28,282 [INFO]   not Sierra: Winter Storm Warning — Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft
+2027-01-01 01:51:28,282 [INFO]   not Sierra: Winter Storm Warning — San Bernardino County Mountains; Riverside County Mountains
+2027-01-01 01:51:28,282 [INFO]   not Sierra: Flood Warning — Sonoma, CA
+2027-01-01 01:51:28,282 [INFO]   not Sierra: High Wind Warning — Parker Valley; Kofa; Yuma; Central La Paz; Southeast Yuma County; Gila River Valley; Palo Verde Valley; Chuckwalla Valle
+2027-01-01 01:51:28,282 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Eastern San Gabriel Mountains
+2027-01-01 01:51:28,282 [INFO]   not Sierra: Winter Storm Warning — Sheep Range; Spring Mountains-Red Rock Canyon
+2027-01-01 01:51:28,282 [INFO]   not Sierra: Winter Storm Warning — Esmeralda and Central Nye County
+2027-01-01 01:51:28,282 [INFO]   not Sierra: Winter Storm Warning — White Pine County; Northwestern Nye County; Northeastern Nye County
+2027-01-01 01:51:28,282 [INFO]   not Sierra: Winter Storm Warning — Ruby Mountains and East Humboldt Range
+2027-01-01 01:51:28,282 [INFO]   not Sierra: Winter Storm Warning — Southern Lander County and Southern Eureka County
+2027-01-01 01:51:28,282 [INFO]   not Sierra: Winter Storm Warning — Northern Elko County; Southwest Elko County; South Central Elko County
+2027-01-01 01:51:28,282 [INFO] NWS: 7 Sierra warning products in 1 hazards
+2027-01-01 01:51:29,162 [INFO] CAL FIRE: 0 active Sierra incidents
+2027-01-01 01:51:29,421 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2027-01-01 01:51:30,255 [INFO] LSR: 5 significant Sierra reports in 12 h
+2027-01-01 01:51:32,953 [INFO] Gauge MDSC1: no flooding 46.64
+2027-01-01 01:51:33,347 [INFO] Gauge OBBC1: no flooding 4.98
+2027-01-01 01:51:33,593 [INFO] Gauge HPIC1: obs not current 
+2027-01-01 01:51:33,927 [INFO] Gauge POHC1: no flooding 2.83
+2027-01-01 01:51:34,279 [INFO] Gauge TRTC1: no flooding 2.55
+2027-01-01 01:51:34,633 [INFO] Gauge UTHC1: no flooding 6.06
+2027-01-01 01:51:35,013 [INFO] Gauge FARC1: no flooding 3.53
+2027-01-01 01:51:35,347 [INFO] Gauge TRRN2: no flooding 4.22
+2027-01-01 01:51:35,827 [INFO] Gauge WOOC1: no flooding 9.61
+2027-01-01 01:51:36,134 [INFO] Gauge CEMC1: no flooding 3.05
+2027-01-01 01:51:36,565 [INFO] Gauge GRDN2: no flooding 9.81
+2027-01-01 01:51:36,894 [INFO] Gauge CLEC1: no flooding 2.18
+2027-01-01 01:51:37,292 [INFO] Gauge EWBC1: no flooding 2.46
+2027-01-01 01:51:37,410 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2027-01-01 01:51:37,411 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=54
