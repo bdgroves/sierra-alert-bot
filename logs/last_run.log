@@ -1,73 +1,52 @@
-2027-01-01 22:56:00,789 [INFO] === Sierra Nevada Alert Bot ===
-2027-01-01 22:56:02,063 [INFO] NWS CA: 119 active alerts
-2027-01-01 22:56:02,541 [INFO] NWS NV: 20 active alerts
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — Kern, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — San Bernardino, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — Orange, CA; San Bernardino, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — San Bernardino, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Winter Storm Warning — San Bernardino County Mountains; Riverside County Mountains
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — Riverside, CA; San Bernardino, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — Inyo, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flood Warning — Inyo, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — San Bernardino, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — Orange, CA; Riverside, CA; San Bernardino, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — San Bernardino, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — San Diego, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Winter Storm Warning — South Central Siskiyou County; North Central and Southeast Siskiyou County
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — Los Angeles, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — San Bernardino, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — Riverside, CA; San Bernardino, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — San Bernardino, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — Los Angeles, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — Los Angeles, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — Orange, CA; Riverside, CA; San Diego, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flood Warning — San Bernardino, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Winter Storm Warning — Southern Trinity; Northwestern and Central Trinity; Northeastern Trinity
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — Riverside, CA; San Diego, CA
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Winter Storm Warning — Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin
-2027-01-01 22:56:02,542 [INFO]   not Sierra: Flash Flood Warning — Riverside, CA; San Bernardino, CA; San Diego, CA
-2027-01-01 22:56:02,543 [INFO]   not Sierra: High Wind Warning — Parker Valley; Kofa; Yuma; Central La Paz; Southeast Yuma County; Gila River Valley; Palo Verde Valley; Chuckwalla Valle
-2027-01-01 22:56:02,543 [INFO]   not Sierra: Flood Warning — San Diego, CA
-2027-01-01 22:56:02,543 [INFO]   not Sierra: Flood Warning — San Bernardino, CA
-2027-01-01 22:56:02,543 [INFO]   not Sierra: Flood Warning — San Diego, CA
-2027-01-01 22:56:02,543 [INFO]   not Sierra: High Wind Warning — Northern Ventura County Mountains; Eastern San Gabriel Mountains
-2027-01-01 22:56:02,543 [INFO]   not Sierra: High Wind Warning — Santa Barbara County Southwestern Coast; Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa B
-2027-01-01 22:56:02,543 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Eastern San Gabriel Mountains
-2027-01-01 22:56:02,543 [INFO]   not Sierra: Winter Storm Warning — Sheep Range; Spring Mountains-Red Rock Canyon
-2027-01-01 22:56:02,543 [INFO]   not Sierra: Winter Storm Warning — Esmeralda and Central Nye County
-2027-01-01 22:56:02,543 [INFO]   not Sierra: Winter Storm Warning — Ruby Mountains and East Humboldt Range
-2027-01-01 22:56:02,543 [INFO]   not Sierra: Winter Storm Warning — Northern Elko County; Southwest Elko County; South Central Elko County
-2027-01-01 22:56:02,543 [INFO]   not Sierra: Winter Storm Warning — Southern Lander County and Southern Eureka County
-2027-01-01 22:56:02,543 [INFO]   not Sierra: Winter Storm Warning — White Pine County; Northwestern Nye County; Northeastern Nye County
-2027-01-01 22:56:02,543 [INFO] NWS: 3 Sierra warning products in 1 hazards
-2027-01-01 22:56:03,171 [INFO] CAL FIRE: 0 active Sierra incidents
-2027-01-01 22:56:03,396 [INFO] NIFC: 0 Nevada fires in the Sierra box
-2027-01-01 22:56:11,191 [INFO] [standby] would post lsr:STO:2027-01-01T15:00:00Z:SNOW:Kingvale
-❄️ Spotter report: 24" of snow
-Kingvale, Nevada Co. CA · Fri 7 AM PST
-Caltrans District 3 recorded a 24 hour snowfall total of 24 inches at Kingvale (6093 feet in elevation).
-#SierraNevada
-
-2027-01-01 22:56:11,192 [INFO] [standby] would post lsr:STO:2027-01-01T13:14:00Z:SNOW:2 E Pinecrest
-❄️ Spotter report: 24" of snow
-2 E Pinecrest, Tuolumne Co. CA · Fri 5:14 AM PST
-Dodge Ridge Ski Resort recorded a 24 hour snowfall total of 24 inches at 8200 feet in elevation.
-#SierraNevada
-
-2027-01-01 22:56:11,192 [INFO] LSR: 4 significant Sierra reports in 12 h
-2027-01-01 22:56:13,387 [INFO] Gauge MDSC1: no flooding 44.74
-2027-01-01 22:56:13,786 [INFO] Gauge OBBC1: no flooding 4.25
-2027-01-01 22:56:14,035 [INFO] Gauge HPIC1: no flooding 2.11
-2027-01-01 22:56:14,368 [INFO] Gauge POHC1: no flooding 2.76
-2027-01-01 22:56:14,708 [INFO] Gauge TRTC1: no flooding 2.55
-2027-01-01 22:56:15,033 [INFO] Gauge UTHC1: no flooding 5.87
-2027-01-01 22:56:15,469 [INFO] Gauge FARC1: no flooding 3.6
-2027-01-01 22:56:15,794 [INFO] Gauge TRRN2: no flooding 3.84
-2027-01-01 22:56:16,120 [INFO] Gauge WOOC1: no flooding 9.65
-2027-01-01 22:56:16,580 [INFO] Gauge CEMC1: no flooding 2.87
-2027-01-01 22:56:17,032 [INFO] Gauge GRDN2: no flooding 9.73
-2027-01-01 22:56:17,357 [INFO] Gauge CLEC1: no flooding 2.16
-2027-01-01 22:56:17,711 [INFO] Gauge EWBC1: no flooding 2.46
-2027-01-01 22:56:17,807 [INFO] USGS: 0 quakes M3.5+ in 24 h
-2027-01-01 22:56:17,808 [INFO] Done. posted=2 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=61
+2027-01-02 03:17:34,102 [INFO] === Sierra Nevada Alert Bot ===
+2027-01-02 03:17:34,712 [INFO] NWS CA: 115 active alerts
+2027-01-02 03:17:34,846 [INFO] NWS NV: 19 active alerts
+2027-01-02 03:17:34,847 [INFO]   not Sierra: Flash Flood Warning — Kern, CA
+2027-01-02 03:17:34,848 [INFO]   not Sierra: Severe Thunderstorm Warning — La Paz, AZ; Yuma, AZ; Imperial, CA; Riverside, CA
+2027-01-02 03:17:34,848 [INFO]   not Sierra: High Wind Warning — Parker Valley; Kofa; Yuma; Central La Paz; Southeast Yuma County; Gila River Valley; Palo Verde Valley
+2027-01-02 03:17:34,848 [INFO]   not Sierra: High Wind Warning — Chuckwalla Valley
+2027-01-02 03:17:34,848 [INFO]   not Sierra: Flash Flood Warning — Inyo, CA
+2027-01-02 03:17:34,848 [INFO]   not Sierra: Flash Flood Warning — San Bernardino, CA
+2027-01-02 03:17:34,848 [INFO]   not Sierra: Flash Flood Warning — La Paz, AZ; Yuma, AZ; Imperial, CA; Riverside, CA
+2027-01-02 03:17:34,848 [INFO]   not Sierra: High Wind Warning — Southern Ventura County Mountains; Northern Ventura County Mountains; Interstate 5 Corridor
+2027-01-02 03:17:34,848 [INFO]   not Sierra: Flash Flood Warning — Los Angeles, CA
+2027-01-02 03:17:34,848 [INFO]   not Sierra: Flood Warning — San Bernardino, CA
+2027-01-02 03:17:34,848 [INFO]   not Sierra: Flood Warning — San Diego, CA
+2027-01-02 03:17:34,848 [INFO]   not Sierra: Flood Warning — San Diego, CA
+2027-01-02 03:17:34,848 [INFO]   not Sierra: Flash Flood Warning — Imperial, CA; Riverside, CA
+2027-01-02 03:17:34,848 [INFO]   not Sierra: Flash Flood Warning — San Bernardino, CA
+2027-01-02 03:17:34,848 [INFO]   not Sierra: Winter Storm Warning — San Bernardino County Mountains; Riverside County Mountains
+2027-01-02 03:17:34,848 [INFO]   not Sierra: Flood Warning — Inyo, CA
+2027-01-02 03:17:34,848 [INFO]   not Sierra: Winter Storm Warning — South Central Siskiyou County; North Central and Southeast Siskiyou County
+2027-01-02 03:17:34,848 [INFO]   not Sierra: Winter Storm Warning — Western Siskiyou County
+2027-01-02 03:17:34,848 [INFO]   not Sierra: Flash Flood Warning — San Bernardino, CA
+2027-01-02 03:17:34,849 [INFO]   not Sierra: Flood Warning — San Bernardino, CA
+2027-01-02 03:17:34,849 [INFO]   not Sierra: Winter Storm Warning — Southern Trinity; Northwestern and Central Trinity; Northeastern Trinity
+2027-01-02 03:17:34,849 [INFO]   not Sierra: Winter Storm Warning — Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin
+2027-01-02 03:17:34,849 [INFO]   not Sierra: Winter Storm Warning — Northern Ventura County Mountains; Eastern San Gabriel Mountains
+2027-01-02 03:17:34,849 [INFO]   not Sierra: Flash Flood Warning — Clark, NV; Nye, NV
+2027-01-02 03:17:34,849 [INFO]   not Sierra: Winter Storm Warning — Sheep Range; Spring Mountains-Red Rock Canyon
+2027-01-02 03:17:34,849 [INFO]   not Sierra: Winter Storm Warning — Esmeralda and Central Nye County
+2027-01-02 03:17:34,849 [INFO]   not Sierra: Winter Storm Warning — Southern Lander County and Southern Eureka County
+2027-01-02 03:17:34,849 [INFO]   not Sierra: Winter Storm Warning — Ruby Mountains and East Humboldt Range
+2027-01-02 03:17:34,849 [INFO]   not Sierra: Winter Storm Warning — Northern Elko County; Southwest Elko County; South Central Elko County
+2027-01-02 03:17:34,849 [INFO]   not Sierra: Winter Storm Warning — White Pine County; Northwestern Nye County; Northeastern Nye County
+2027-01-02 03:17:34,849 [INFO] NWS: 3 Sierra warning products in 1 hazards
+2027-01-02 03:17:35,154 [INFO] CAL FIRE: 0 active Sierra incidents
+2027-01-02 03:17:35,386 [INFO] NIFC: 0 Nevada fires in the Sierra box
+2027-01-02 03:17:36,003 [INFO] LSR: 0 significant Sierra reports in 12 h
+2027-01-02 03:17:37,343 [INFO] Gauge MDSC1: no flooding 44.19
+2027-01-02 03:17:37,519 [INFO] Gauge OBBC1: no flooding 4.82
+2027-01-02 03:17:37,803 [INFO] Gauge HPIC1: no flooding 2.15
+2027-01-02 03:17:37,952 [INFO] Gauge POHC1: no flooding 2.76
+2027-01-02 03:17:38,004 [INFO] Gauge TRTC1: no flooding 2.55
+2027-01-02 03:17:38,038 [INFO] Gauge UTHC1: no flooding 5.86
+2027-01-02 03:17:38,234 [INFO] Gauge FARC1: no flooding 3.6
+2027-01-02 03:17:38,401 [INFO] Gauge TRRN2: no flooding 4.07
+2027-01-02 03:17:38,550 [INFO] Gauge WOOC1: no flooding 9.62
+2027-01-02 03:17:39,711 [INFO] Gauge CEMC1: out of service 2.76
+2027-01-02 03:17:40,701 [INFO] Gauge GRDN2: no flooding 9.71
+2027-01-02 03:17:40,761 [INFO] Gauge CLEC1: no flooding 2.17
+2027-01-02 03:17:40,796 [INFO] Gauge EWBC1: no flooding 2.46
+2027-01-02 03:17:40,960 [INFO] USGS: 0 quakes M3.5+ in 24 h
+2027-01-02 03:17:40,961 [INFO] Done. posted=0 failed=0 held=0 bootstrap=False dry_run=False standby=True cache=61
